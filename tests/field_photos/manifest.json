@@ -1,0 +1,184 @@
+{
+  "images": [
+    {
+      "file": "01_Tomato___Late_blight.jpg",
+      "true_label": "Tomato___Late_blight",
+      "plantdoc_class": "Tomato leaf late blight",
+      "original_filename": "110822-206-Tomato-blight.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf%20late%20blight/110822-206-Tomato-blight.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf%20late%20blight/110822-206-Tomato-blight.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "02_Tomato___Late_blight.jpg",
+      "true_label": "Tomato___Late_blight",
+      "plantdoc_class": "Tomato leaf late blight",
+      "original_filename": "18c.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf%20late%20blight/18c.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf%20late%20blight/18c.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "03_Tomato___Early_blight.jpg",
+      "true_label": "Tomato___Early_blight",
+      "plantdoc_class": "Tomato Early blight leaf",
+      "original_filename": "039b47d574bc4bb8a14259a1cd96a741.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20Early%20blight%20leaf/039b47d574bc4bb8a14259a1cd96a741.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20Early%20blight%20leaf/039b47d574bc4bb8a14259a1cd96a741.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "04_Tomato___Early_blight.jpg",
+      "true_label": "Tomato___Early_blight",
+      "plantdoc_class": "Tomato Early blight leaf",
+      "original_filename": "100983448.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20Early%20blight%20leaf/100983448.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20Early%20blight%20leaf/100983448.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "05_Tomato___healthy.jpg",
+      "true_label": "Tomato___healthy",
+      "plantdoc_class": "Tomato leaf",
+      "original_filename": "1684.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf/1684.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf/1684.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "06_Tomato___healthy.jpg",
+      "true_label": "Tomato___healthy",
+      "plantdoc_class": "Tomato leaf",
+      "original_filename": "2013-08-20-06.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf/2013-08-20-06.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf/2013-08-20-06.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "07_Tomato___Leaf_Mold.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "plantdoc_class": "Tomato mold leaf",
+      "original_filename": "BIGSD.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20mold%20leaf/BIGSD.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20mold%20leaf/BIGSD.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "08_Tomato___Septoria_leaf_spot.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "plantdoc_class": "Tomato Septoria leaf spot",
+      "original_filename": "0.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20Septoria%20leaf%20spot/0.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20Septoria%20leaf%20spot/0.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "09_Tomato___Bacterial_spot.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "plantdoc_class": "Tomato leaf bacterial spot",
+      "original_filename": "07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf%20bacterial%20spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf%20bacterial%20spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "10_Tomato___Tomato_mosaic_virus.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "plantdoc_class": "Tomato leaf mosaic virus",
+      "original_filename": "9511.img.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf%20mosaic%20virus/9511.img.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf%20mosaic%20virus/9511.img.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "11_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "plantdoc_class": "Tomato leaf yellow virus",
+      "original_filename": "11-40580_5.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Tomato%20leaf%20yellow%20virus/11-40580_5.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Tomato%20leaf%20yellow%20virus/11-40580_5.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "12_Potato___Early_blight.jpg",
+      "true_label": "Potato___Early_blight",
+      "plantdoc_class": "Potato leaf early blight",
+      "original_filename": "3023.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Potato%20leaf%20early%20blight/3023.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Potato%20leaf%20early%20blight/3023.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "13_Potato___Early_blight.jpg",
+      "true_label": "Potato___Early_blight",
+      "plantdoc_class": "Potato leaf early blight",
+      "original_filename": "backus-056-potato-blight.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Potato%20leaf%20early%20blight/backus-056-potato-blight.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Potato%20leaf%20early%20blight/backus-056-potato-blight.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "14_Potato___Late_blight.jpg",
+      "true_label": "Potato___Late_blight",
+      "plantdoc_class": "Potato leaf late blight",
+      "original_filename": "1421_0.jpeg?itok=FMtmgePj.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Potato%20leaf%20late%20blight/1421_0.jpeg%3Fitok=FMtmgePj.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Potato%20leaf%20late%20blight/1421_0.jpeg%3Fitok%3DFMtmgePj.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "15_Potato___Late_blight.jpg",
+      "true_label": "Potato___Late_blight",
+      "plantdoc_class": "Potato leaf late blight",
+      "original_filename": "20090710-lateblight.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Potato%20leaf%20late%20blight/20090710-lateblight.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Potato%20leaf%20late%20blight/20090710-lateblight.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "16_Corn_maize___Common_rust_.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "plantdoc_class": "Corn rust leaf",
+      "original_filename": "0796.39maizerust.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Corn%20rust%20leaf/0796.39maizerust.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Corn%20rust%20leaf/0796.39maizerust.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "17_Corn_maize___Northern_Leaf_Blight.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "plantdoc_class": "Corn leaf blight",
+      "original_filename": "02c.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Corn%20leaf%20blight/02c.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Corn%20leaf%20blight/02c.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    },
+    {
+      "file": "18_Corn_maize___Cercospora_leaf_spot_Gray_leaf_spot.jpg",
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "plantdoc_class": "Corn Gray leaf spot",
+      "original_filename": "IMG_42231.jpg",
+      "source_url": "https://github.com/pratikkayal/PlantDoc-Dataset/blob/master/test/Corn%20Gray%20leaf%20spot/IMG_42231.jpg",
+      "download_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master/test/Corn%20Gray%20leaf%20spot/IMG_42231.jpg",
+      "license": "CC BY 4.0",
+      "dataset": "PlantDoc-Dataset (test split)"
+    }
+  ]
+}

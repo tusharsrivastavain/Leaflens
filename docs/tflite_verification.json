@@ -1,0 +1,13 @@
+{
+  "num_images": 300,
+  "top1_agreement_count": 296,
+  "top1_agreement_rate": 0.9866666666666667,
+  "keras_subset_accuracy": 0.9333333333333333,
+  "tflite_subset_accuracy": 0.9333333333333333,
+  "keras_size_bytes": 23381938,
+  "keras_size_mb": 23.38,
+  "tflite_size_bytes": 2527808,
+  "tflite_size_mb": 2.53,
+  "compression_ratio": 9.25,
+  "runtime": "tensorflow.lite.python.interpreter"
+}
