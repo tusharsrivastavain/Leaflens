@@ -14,13 +14,14 @@ COPY app.py .
 COPY src/ src/
 COPY data/advice.json data/advice.json
 COPY models/ models/
-COPY audio/ audio/
+
+# Pre-generate cached Hindi/English MP3s during image build (falls back to empty dir if offline)
+RUN mkdir -p audio && (python src/generate_audio.py || true)
 
 EXPOSE 8501
 
 ENV STREAMLIT_SERVER_HEADLESS=true \
     STREAMLIT_SERVER_ADDRESS=0.0.0.0 \
-    STREAMLIT_SERVER_PORT=8501 \
     MPLCONFIGDIR=/tmp/matplotlib
 
-CMD ["streamlit", "run", "app.py"]
+CMD ["sh", "-c", "streamlit run app.py --server.port=${PORT:-8501} --server.address=0.0.0.0"]
