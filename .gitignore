@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+data/plantvillage/
+data/_pv_tmp/
+data/plantdoc/
+data/feedback_log.csv
+models/*.keras
+audio/
+.DS_Store
+.pytest_cache/
