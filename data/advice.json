@@ -1,0 +1,252 @@
+{
+  "_default": {
+    "en": {"name": "Unrecognised condition", "steps": [
+      "Take a clearer, close-up photo of a single leaf in daylight.",
+      "Show the affected plant to your nearest Krishi Vigyan Kendra (KVK) or agriculture officer before spraying anything."
+    ]},
+    "hi": {"name": "बीमारी की पहचान नहीं हो सकी", "steps": [
+      "दिन की रोशनी में एक पत्ती की साफ़ और पास से फ़ोटो लें।",
+      "कोई भी दवा छिड़कने से पहले अपने नज़दीकी कृषि विज्ञान केंद्र या कृषि अधिकारी को पौधा दिखाएँ।"
+    ]}
+  },
+  "Tomato___Late_blight": {
+    "en": {"name": "Tomato - Late blight", "steps": [
+      "Remove and destroy badly infected leaves and plants; do not compost them.",
+      "Avoid overhead watering and keep plants well spaced for air flow.",
+      "Ask your local agriculture officer which fungicide is recommended for your area and follow the label dose."
+    ]},
+    "hi": {"name": "टमाटर - पछेती झुलसा रोग", "steps": [
+      "ज़्यादा संक्रमित पत्तियों और पौधों को निकालकर नष्ट कर दें, खाद के गड्ढे में न डालें।",
+      "ऊपर से सिंचाई न करें और पौधों के बीच हवा के लिए पर्याप्त दूरी रखें।",
+      "अपने क्षेत्र के लिए सही फफूंदनाशक की जानकारी कृषि अधिकारी से लें और लेबल पर लिखी मात्रा का ही उपयोग करें।"
+    ]}
+  },
+  "Tomato___Early_blight": {
+    "en": {"name": "Tomato - Early blight", "steps": [
+      "Remove lower infected leaves and clear fallen plant debris from the field.",
+      "Rotate crops; avoid planting tomato or potato in the same plot every season.",
+      "Consult your agriculture officer for a suitable fungicide and follow the label dose."
+    ]},
+    "hi": {"name": "टमाटर - अगेती झुलसा रोग", "steps": [
+      "नीचे की संक्रमित पत्तियाँ हटाएँ और खेत से गिरे हुए पौधों के अवशेष साफ़ करें।",
+      "फसल चक्र अपनाएँ; हर मौसम में एक ही खेत में टमाटर या आलू न लगाएँ।",
+      "उपयुक्त फफूंदनाशक के लिए कृषि अधिकारी से सलाह लें और लेबल की मात्रा के अनुसार ही प्रयोग करें।"
+    ]}
+  },
+  "Tomato___Leaf_Mold": {
+    "en": {"name": "Tomato - Leaf mold", "steps": [
+      "Improve ventilation and reduce humidity around the plants.",
+      "Remove infected leaves and avoid wetting the foliage when watering.",
+      "Consult your agriculture officer if it keeps spreading."
+    ]},
+    "hi": {"name": "टमाटर - पत्ती फफूंद रोग", "steps": [
+      "पौधों के आसपास हवा का आवागमन बढ़ाएँ और नमी कम रखें।",
+      "संक्रमित पत्तियाँ हटाएँ और सिंचाई करते समय पत्तियों को गीला न करें।",
+      "अगर रोग फैलता रहे तो कृषि अधिकारी से सलाह लें।"
+    ]}
+  },
+  "Potato___Late_blight": {
+    "en": {"name": "Potato - Late blight", "steps": [
+      "Destroy infected plants and any volunteer potato plants nearby.",
+      "Use certified disease-free seed tubers next season.",
+      "Contact your agriculture officer quickly; this disease spreads fast in cool, humid weather."
+    ]},
+    "hi": {"name": "आलू - पछेती झुलसा रोग", "steps": [
+      "संक्रमित पौधों और आसपास उगे बेकार आलू के पौधों को नष्ट कर दें।",
+      "अगले मौसम में प्रमाणित रोगमुक्त बीज कंद का उपयोग करें।",
+      "तुरंत कृषि अधिकारी से संपर्क करें, क्योंकि यह रोग ठंडे और नम मौसम में तेज़ी से फैलता है।"
+    ]}
+  },
+  "Potato___Early_blight": {
+    "en": {"name": "Potato - Early blight", "steps": [
+      "Remove infected leaves and keep the field free of old plant debris.",
+      "Keep plants well fed and watered, since stressed plants are more affected.",
+      "Ask your agriculture officer about a suitable fungicide and follow the label dose."
+    ]},
+    "hi": {"name": "आलू - अगेती झुलसा रोग", "steps": [
+      "संक्रमित पत्तियाँ हटाएँ और खेत को पुराने पौधों के अवशेषों से साफ़ रखें।",
+      "पौधों को पर्याप्त खाद और पानी दें, क्योंकि कमज़ोर पौधों पर रोग ज़्यादा लगता है।",
+      "उपयुक्त फफूंदनाशक के बारे में कृषि अधिकारी से पूछें और लेबल की मात्रा का पालन करें।"
+    ]}
+  },
+  "Corn_(maize)___Common_rust_": {
+    "en": {"name": "Maize - Common rust", "steps": [
+      "Check neighbouring plants; rust spreads by wind-borne spores.",
+      "Plant resistant hybrids in the next season.",
+      "Consult your agriculture officer if more than a few leaves are affected."
+    ]},
+    "hi": {"name": "मक्का - सामान्य रतुआ रोग", "steps": [
+      "आसपास के पौधों की जाँच करें, क्योंकि यह रोग हवा से फैलता है।",
+      "अगले मौसम में रोग प्रतिरोधी किस्में लगाएँ।",
+      "अगर कुछ पत्तियों से ज़्यादा प्रभावित हों तो कृषि अधिकारी से सलाह लें।"
+    ]}
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "en": {"name": "Maize - Northern leaf blight", "steps": [
+      "Plough under crop residue after harvest to reduce carry-over of the fungus.",
+      "Rotate with a non-cereal crop.",
+      "Consult your agriculture officer about resistant varieties and treatment."
+    ]},
+    "hi": {"name": "मक्का - उत्तरी पत्ती झुलसा रोग", "steps": [
+      "कटाई के बाद फसल के अवशेषों को खेत में जोतकर दबा दें ताकि फफूंद अगले मौसम तक न बचे।",
+      "अनाज के बजाय किसी दूसरी फसल के साथ फसल चक्र अपनाएँ।",
+      "प्रतिरोधी किस्मों और उपचार के लिए कृषि अधिकारी से सलाह लें।"
+    ]}
+  },
+  "Apple___Apple_scab": {
+    "en": {"name": "Apple - Scab", "steps": [
+      "Rake and destroy fallen leaves in autumn to reduce spores.",
+      "Prune to open the canopy so leaves dry quickly.",
+      "Ask your horticulture officer for the recommended spray schedule."
+    ]},
+    "hi": {"name": "सेब - स्कैब रोग", "steps": [
+      "पतझड़ में गिरी हुई पत्तियाँ इकट्ठा करके नष्ट कर दें ताकि बीजाणु कम हों।",
+      "छँटाई करें ताकि पत्तियाँ जल्दी सूखें।",
+      "छिड़काव के सही कार्यक्रम के लिए बागवानी अधिकारी से पूछें।"
+    ]}
+  },
+  "Grape___Black_rot": {
+    "en": {"name": "Grape - Black rot", "steps": [
+      "Remove and destroy infected leaves and shrivelled black fruit (mummies).",
+      "Improve air flow through pruning and training.",
+      "Consult your horticulture officer for a spray schedule."
+    ]},
+    "hi": {"name": "अंगूर - काला सड़न रोग", "steps": [
+      "संक्रमित पत्तियों और सूखकर काले पड़े फलों को हटाकर नष्ट कर दें।",
+      "छँटाई और बेलों को सही तरह बाँधकर हवा का आवागमन बढ़ाएँ।",
+      "छिड़काव के कार्यक्रम के लिए बागवानी अधिकारी से सलाह लें।"
+    ]}
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "en": {"name": "Bell pepper - Bacterial spot", "steps": [
+      "Use disease-free seed and avoid working in the field when plants are wet.",
+      "Remove badly infected plants and rotate crops.",
+      "Consult your agriculture officer for treatment options."
+    ]},
+    "hi": {"name": "शिमला मिर्च - जीवाणु धब्बा रोग", "steps": [
+      "रोगमुक्त बीज का उपयोग करें और पौधे गीले हों तब खेत में काम न करें।",
+      "ज़्यादा संक्रमित पौधे हटा दें और फसल चक्र अपनाएँ।",
+      "उपचार के विकल्पों के लिए कृषि अधिकारी से सलाह लें।"
+    ]}
+  },
+  "Tomato___healthy": {
+    "en": {"name": "Tomato - Healthy", "steps": [
+      "The leaf looks healthy. Keep monitoring the crop weekly.",
+      "Water at the base of the plant and keep good spacing."
+    ]},
+    "hi": {"name": "टमाटर - स्वस्थ पत्ती", "steps": [
+      "पत्ती स्वस्थ दिख रही है। हर हफ़्ते फसल की जाँच करते रहें।",
+      "पौधे की जड़ के पास सिंचाई करें और पौधों के बीच उचित दूरी रखें।"
+    ]}
+  },
+  "Potato___healthy": {
+    "en": {"name": "Potato - Healthy", "steps": [
+      "The leaf looks healthy. Keep monitoring the crop weekly."
+    ]},
+    "hi": {"name": "आलू - स्वस्थ पत्ती", "steps": [
+      "पत्ती स्वस्थ दिख रही है। हर हफ़्ते फसल की जाँच करते रहें।"
+    ]}
+  },
+  "Tomato___Bacterial_spot": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Bacterial spot", "steps": [
+      "Remove badly infected leaves and avoid working in the field when foliage is wet.",
+      "Use certified disease-free seed and avoid overhead watering.",
+      "Rotate away from tomato and pepper next season, and confirm treatment options with your local agriculture officer or Krishi Vigyan Kendra (KVK)."
+    ]},
+    "hi": {"name": "टमाटर - जीवाणु धब्बा रोग", "steps": [
+      "ज़्यादा संक्रमित पत्तियाँ हटा दें और पौधे गीले हों तब खेत में काम न करें।",
+      "प्रमाणित रोगमुक्त बीज का उपयोग करें और ऊपर से सिंचाई करने से बचें।",
+      "अगले मौसम में टमाटर और मिर्च से फसल चक्र अपनाएँ तथा उपचार के लिए अपने स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।"
+    ]}
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Septoria leaf spot", "steps": [
+      "Remove and destroy lower infected leaves and clear fallen plant debris from the field.",
+      "Water at the base of the plant to keep leaves dry and space plants for airflow.",
+      "Confirm suitable control measures with your local agriculture officer or Krishi Vigyan Kendra (KVK) before spraying anything."
+    ]},
+    "hi": {"name": "टमाटर - सेप्टोरिया पत्ती धब्बा रोग", "steps": [
+      "नीचे की संक्रमित पत्तियों को हटाकर नष्ट करें और खेत से गिरे अवशेष साफ़ रखें।",
+      "पत्तियों को सूखा रखने के लिए जड़ के पास पानी दें और हवा के लिए उचित दूरी रखें।",
+      "किसी भी छिड़काव से पहले अपने स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सही उपाय की पुष्टि करें।"
+    ]}
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Two-spotted spider mite", "steps": [
+      "Check the undersides of leaves for fine webbing and tiny mites.",
+      "Remove heavily infested leaves and keep plants well watered, since dusty, dry stress worsens mite buildup.",
+      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for safe, locally recommended management."
+    ]},
+    "hi": {"name": "टमाटर - दो-धब्बेदार मकड़ी कीट (स्पाइडर माइट)", "steps": [
+      "पत्तियों की निचली सतह पर बारीक जाले और छोटे कीटों की जाँच करें।",
+      "ज़्यादा प्रभावित पत्तियाँ हटाएँ और पौधों को पर्याप्त पानी दें, क्योंकि सूखे और धूल भरे हालात में ये कीट बढ़ते हैं।",
+      "सुरक्षित और क्षेत्र के अनुसार सही रोकथाम के लिए स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।"
+    ]}
+  },
+  "Tomato___Target_Spot": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Target spot", "steps": [
+      "Remove infected leaves and prune gently to improve air circulation around plants.",
+      "Avoid overhead irrigation and clear crop residue after harvest.",
+      "Check with your local agriculture officer or Krishi Vigyan Kendra (KVK) before applying any treatment."
+    ]},
+    "hi": {"name": "टमाटर - टारगेट स्पॉट रोग", "steps": [
+      "संक्रमित पत्तियाँ हटाएँ और हवा के बहाव के लिए पौधों में उचित दूरी बनाए रखें।",
+      "ऊपर से सिंचाई करने से बचें और कटाई के बाद फसल अवशेष साफ़ करें।",
+      "कोई भी उपचार अपनाने से पहले अपने स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।"
+    ]}
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Yellow leaf curl virus", "steps": [
+      "Remove and safely destroy badly infected plants early so the virus does not spread.",
+      "Watch for whiteflies, which carry this virus between plants, and manage weeds around the field.",
+      "Ask your local agriculture officer or Krishi Vigyan Kendra (KVK) about tolerant varieties and vector control."
+    ]},
+    "hi": {"name": "टमाटर - पीला पत्ता मरोड़ विषाणु (लीफ कर्ल)", "steps": [
+      "विषाणु फैलने से रोकने के लिए ज़्यादा संक्रमित पौधों को समय पर हटाकर नष्ट कर दें।",
+      "सफ़ेद मक्खी की निगरानी करें, क्योंकि यही इस रोग को फैलाती है, और खेत के आसपास खरपतवार साफ़ रखें।",
+      "सहिष्णु किस्मों और कीट नियंत्रण के लिए स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।"
+    ]}
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "needs_expert_review": true,
+    "en": {"name": "Tomato - Mosaic virus", "steps": [
+      "Remove and destroy infected plants; do not compost them.",
+      "Wash hands and clean pruning tools with soap and water after touching infected plants, as the virus spreads by contact.",
+      "Confirm diagnosis and next steps with your local agriculture officer or Krishi Vigyan Kendra (KVK)."
+    ]},
+    "hi": {"name": "टमाटर - मोज़ेक विषाणु", "steps": [
+      "संक्रमित पौधों को निकालकर नष्ट कर दें, उन्हें खाद के गड्ढे में न डालें।",
+      "संक्रमित पौधे छूने के बाद हाथ और औज़ार साबुन व पानी से धोएँ, क्योंकि यह रोग संपर्क से फैलता है।",
+      "सही पहचान और अगले कदमों के लिए स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से पुष्टि करें।"
+    ]}
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "needs_expert_review": true,
+    "en": {"name": "Maize - Gray leaf spot", "steps": [
+      "Manage crop residue after harvest so the fungus does not survive easily into the next season.",
+      "Rotate maize with a non-host crop and consider resistant hybrids next season.",
+      "Consult your local agriculture officer or Krishi Vigyan Kendra (KVK) if lesions spread across many plants."
+    ]},
+    "hi": {"name": "मक्का - धूसर पत्ती धब्बा (ग्रे लीफ स्पॉट) रोग", "steps": [
+      "कटाई के बाद फसल अवशेषों का प्रबंधन करें ताकि फफूंद अगले मौसम तक न बचे।",
+      "दूसरी फसल के साथ फसल चक्र अपनाएँ और अगले मौसम में प्रतिरोधी संकर किस्में चुनें।",
+      "यदि धब्बे कई पौधों पर फैलें तो स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र से सलाह लें।"
+    ]}
+  },
+  "Corn_(maize)___healthy": {
+    "needs_expert_review": true,
+    "en": {"name": "Maize - Healthy", "steps": [
+      "The leaf looks healthy. Continue weekly field monitoring for spots, rust, or pests.",
+      "Maintain balanced nutrition, proper spacing, and good drainage."
+    ]},
+    "hi": {"name": "मक्का - स्वस्थ पत्ती", "steps": [
+      "पत्ती स्वस्थ दिख रही है। धब्बों, रतुआ या कीटों के लिए हर हफ़्ते खेत की जाँच करते रहें।",
+      "संतुलित पोषण, उचित दूरी और सही जल निकासी बनाए रखें।"
+    ]}
+  }
+}
