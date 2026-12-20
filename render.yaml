@@ -7,3 +7,4 @@ services:
     envVars:
       - key: STREAMLIT_SERVER_HEADLESS
         value: "true"
+

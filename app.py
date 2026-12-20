@@ -133,6 +133,39 @@ def feedback(raw, result, img_id):
             st.rerun()
 
 
+def explain_match(image, result, image_id):
+    label, score = result.scores[0]
+    key = (image_id, label, score)
+    with st.expander(t("Which parts of the photo affected the score?",
+                       "फ़ोटो के किन हिस्सों से स्कोर बदला?")):
+        st.write(t("Blur one of 16 areas at a time and recheck the same possible match.",
+                   "एक बार में 16 में से एक हिस्से को धुँधला करके उसी अनुमान का स्कोर फिर से जाँचें।"))
+        if st.session_state.get("explanation", (None,))[0] != key:
+            if not st.button(t("Show score changes", "स्कोर में बदलाव देखें"), key="explain"):
+                return
+            from explain import tile_scores
+
+            with st.spinner(t("Checking 16 areas…", "16 हिस्सों की जाँच हो रही है…")):
+                scores = tile_scores(load_model(), image, label)
+                # Keep only the most recent scores in this user's session.
+                st.session_state.explanation = (key, scores)
+        scores = st.session_state.explanation[1]
+        drop = score - min(scores)
+        if drop < 0.01:
+            st.info(t("No single area lowered the score by a full percentage point.",
+                      "किसी एक हिस्से से स्कोर एक प्रतिशत अंक भी नहीं घटा।"))
+        else:
+            from explain import sensitivity_map
+
+            st.image(sensitivity_map(image, score, scores), width="stretch")
+            st.write(t(f"Blurring the outlined area lowered the score from {score:.1%} to {min(scores):.1%}.",
+                       f"घेरे वाले हिस्से को धुँधला करने पर स्कोर {score:.1%} से घटकर {min(scores):.1%} हुआ।"))
+            st.caption(t("Deeper orange means a larger drop. If the outline is mostly background, try a closer photo.",
+                         "गहरा नारंगी रंग बड़ी गिरावट दिखाता है। अगर घेरे में ज़्यादातर पृष्ठभूमि है तो पास से फ़ोटो लें।"))
+        st.caption(t("This checks how the model responds to blur. It cannot locate disease or measure damage.",
+                     "यह जाँच धुँधलेपन से मॉडल पर असर दिखाती है। इससे बीमारी का स्थान या नुकसान नहीं मापा जा सकता।"))
+
+
 def show_result(raw, crop, demo):
     try:
         image = read_photo(raw)
@@ -172,6 +205,8 @@ def show_result(raw, crop, demo):
         if advice.get("needs_expert_review"):
             st.caption(t("Draft guidance awaiting expert review.", "विशेषज्ञ की समीक्षा अभी बाकी है।"))
         voice(result.advice_label, lang)
+    if result.accepted:
+        explain_match(image, result, image_id)
     with st.expander(t("Take a note to an agriculture officer", "कृषि अधिकारी के लिए विवरण बनाएँ")):
         spread = st.selectbox(t("Where do you see changes?", "बदलाव कहाँ दिखे?"), range(len(SPREAD)),
                               format_func=lambda i: t(*SPREAD[i]), key=f"spread_{image_id}")

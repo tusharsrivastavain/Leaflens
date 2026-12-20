@@ -31,6 +31,16 @@ Generate speech once online. This sends only the static guidance text to gTTS. T
 
 Examples come from [PlantDoc, Singh et al.](docs/field_test_sources.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example picker supplies the crop. The model runs on the actual pixels every time.
 
+### Show how the model responds to the photo
+
+Choose **English → Examples → Tomato · A**. Open **Which parts of the photo affected the score?** and click **Show score changes**. On our local run, blurring the outlined region lowered the yellow leaf curl score from 97.3% to 62.1%.
+
+![Tomato example with the most influential area outlined in white](docs/score_changes.png)
+
+LeafLens blurs one tile at a time in a 4 × 4 grid and runs the model 16 more times on demand. It always tracks the original class. Orange intensity represents a decrease in score, saturating at 30 percentage points. If every decrease is below one percentage point, the app skips the overlay. This experiment can flag possible background dependence. It cannot identify infected tissue, measure severity or verify the prediction. It leaves the screening decision unchanged.
+
+Image adapted from [PlantDoc example 11](docs/field_test_sources.md), Singh et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). LeafLens added the score overlay.
+
 ## What the app checks
 
 - Select a supported crop. Other or unsure selections stop the scan. The upload path accepts JPG and PNG up to 12 MB and 24 megapixels, corrects phone orientation and checks for obvious exposure or detail problems.
@@ -160,6 +170,7 @@ docker run -p 8501:8501 leaflens
 ```
 app.py                     Streamlit workflow and optional feedback
 src/triage.py              Photo checks and decision rule
+src/explain.py             Optional blur sensitivity map
 src/field_note.py          Upload handling and printable bilingual HTML
 src/infer.py               Shared TFLite inference wrapper
 src/advice.py              Bilingual advice lookup in data/advice.json

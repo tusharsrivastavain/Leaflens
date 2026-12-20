@@ -175,9 +175,34 @@ def test_example_routes_and_language_switch():
     app.segmented_control(key="source").set_value("demo").run()
     assert not app.exception
     assert any("Yellow leaf curl" in s.value for s in app.subheader)
+    app.button(key="explain").click().run()
+    assert not app.exception
+    assert len(app.session_state["explanation"][1]) == 16
     app.selectbox(key="example").set_value("02").run()
     assert "disagree" in app.warning[0].value
+    assert all(b.key != "explain" for b in app.button)
     app.selectbox(key="example").set_value("03").run()
     assert "closer" in app.warning[0].value
     app.radio(key="language").set_value("hi").run()
     assert not app.exception and "पहचान" in app.warning[0].value
+
+
+def test_blur_tracks_original_class_when_winner_changes():
+    from explain import tile_scores, sensitivity_map
+
+    class TextureModel:
+        labels = ["leaf", "other"]
+
+        def predict(self, image, top_k):
+            if image.getpixel((10, 10))[0] < 200:
+                return [("other", .92), ("leaf", .08)]
+            return [("leaf", .81), ("other", .19)]
+
+    image = Image.new("RGB", (224, 224))
+    image.putpixel((10, 10), (255, 255, 255))
+    scores = tile_scores(TextureModel(), image, "leaf")
+    assert scores == [.08] + [.81] * 15
+    preview = sensitivity_map(image, .81, scores)
+    assert preview.getpixel((20, 20))[0] > 0
+    assert preview.getpixel((80, 20)) == image.getpixel((80, 20))
+    assert image.getpixel((10, 10)) == (255, 255, 255)
