@@ -7,7 +7,13 @@ data/_pv_tmp/
 data/plantdoc/
 data/feedback_log.csv
 models/*.keras
-tests/
+tests/*
+!tests/field_photos/
+tests/field_photos/*
+!tests/field_photos/02_*.jpg
+!tests/field_photos/03_*.jpg
+!tests/field_photos/11_*.jpg
+!tests/field_photos/16_*.jpg
 docs/
 .pytest_cache/
 .DS_Store

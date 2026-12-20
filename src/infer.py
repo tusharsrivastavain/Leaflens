@@ -6,6 +6,7 @@ Usage:
 import json
 import sys
 from pathlib import Path
+from threading import Lock
 
 import numpy as np
 from PIL import Image
@@ -25,6 +26,7 @@ class LeafClassifier:
         labels_path = labels_path or ROOT / "models" / "labels.json"
         self.labels = json.loads(Path(labels_path).read_text())
         self.interpreter = Interpreter(model_path=str(model_path))
+        self._lock = Lock()
         self.interpreter.allocate_tensors()
         self.input_idx = self.interpreter.get_input_details()[0]["index"]
         self.output_idx = self.interpreter.get_output_details()[0]["index"]
@@ -37,9 +39,12 @@ class LeafClassifier:
         return np.expand_dims(np.asarray(image, dtype=np.float32), axis=0)
 
     def predict(self, image, top_k=3):
-        self.interpreter.set_tensor(self.input_idx, self._prepare(image))
-        self.interpreter.invoke()
-        probs = self.interpreter.get_tensor(self.output_idx)[0]
+        pixels = self._prepare(image)
+        # Streamlit shares one interpreter between sessions.
+        with self._lock:
+            self.interpreter.set_tensor(self.input_idx, pixels)
+            self.interpreter.invoke()
+            probs = self.interpreter.get_tensor(self.output_idx)[0]
         order = np.argsort(probs)[::-1][:top_k]
         return [(self.labels[i], float(probs[i])) for i in order]
 

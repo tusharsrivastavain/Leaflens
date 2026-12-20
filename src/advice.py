@@ -28,4 +28,5 @@ def spoken_text(label, lang="hi"):
     """One short paragraph suitable for text-to-speech."""
     a = get_advice(label, lang)
     sep = "। " if lang == "hi" else ". "
-    return a["name"] + sep + " ".join(a["steps"])
+    prefix = "" if label == "_default" else ("संभावित पहचान। " if lang == "hi" else "Possible match. ")
+    return prefix + a["name"] + sep + " ".join(a["steps"])

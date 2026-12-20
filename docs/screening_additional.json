@@ -1,0 +1,732 @@
+{
+  "model_sha256": "ddc0032e55f7b8d1d3502e8535b7f323bd0fbb030543949d4a50295d0350b035",
+  "runtime": "tensorflow",
+  "runtime_version": "2.21.0",
+  "pillow": "12.3.0",
+  "threshold": 0.6,
+  "crop_input": "correct crop assumed from manifest",
+  "plantdoc_revision": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "count": 86,
+  "reasons": {
+    "match": 45,
+    "weak": 30,
+    "crop": 10,
+    "small": 1
+  },
+  "policies": {
+    "single": {
+      "shown": 51,
+      "correct": 32,
+      "wrong": 19,
+      "withheld": 35,
+      "coverage": 0.5930232558139535,
+      "accuracy_when_shown": 0.6274509803921569
+    },
+    "single_with_crop": {
+      "shown": 45,
+      "correct": 32,
+      "wrong": 13,
+      "withheld": 41,
+      "coverage": 0.5232558139534884,
+      "accuracy_when_shown": 0.7111111111111111
+    },
+    "four_views_with_crop": {
+      "shown": 37,
+      "correct": 24,
+      "wrong": 13,
+      "withheld": 49,
+      "coverage": 0.43023255813953487,
+      "accuracy_when_shown": 0.6486486486486487
+    }
+  },
+  "photos": [
+    {
+      "photo": "test/Corn Gray leaf spot/rsz0803Figure6.jpg",
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single": "Corn_(maize)___Northern_Leaf_Blight",
+      "single_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "four_views_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn Gray leaf spot/show_picture.asp?id=aaaaaaaaaaogcqq&w2=420&h2=378&clip=center,420,378&meta=0.jpg",
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "four_views_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn Gray leaf spot/strom5.jpg",
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Corn leaf blight/0796.20graylssymt.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "four_views_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn leaf blight/07c.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Corn leaf blight/0c.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Northern_Leaf_Blight",
+      "single_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn leaf blight/1321189.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "four_views_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn leaf blight/160314_web.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Northern_Leaf_Blight",
+      "single_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "four_views_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn leaf blight/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Corn leaf blight/Common%20Diseases%20Figure%201.JPG.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Northern_Leaf_Blight",
+      "single_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "four_views_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn leaf blight/Corn-SCLB-2017-1.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Corn leaf blight/corn-disease-update-fig-3-gray-leaf-spot.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "four_views_with_crop": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/0796.40comrust.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/0796.47southrust.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/0796.52srusttelia.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Corn rust leaf/12-19striprustJIM.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/1355.50commonrust.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/2256-body-1501555581-1.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/393.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/5496239405_d95bdb97d1_z.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Corn rust leaf/80104747.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Early_blight",
+      "single_with_crop": "Potato___Early_blight",
+      "four_views_with_crop": "Potato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Early_blight",
+      "single_with_crop": "Potato___Early_blight",
+      "four_views_with_crop": "Potato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/earlyblightpotato.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Early_blight",
+      "single_with_crop": "Potato___Early_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": "Potato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Early_blight",
+      "single_with_crop": "Potato___Early_blight",
+      "four_views_with_crop": "Potato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf early blight/potatobd001.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Tomato___Early_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Potato leaf late blight/2540_600.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": "Potato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf late blight/LateBlight04.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": "Potato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Potato leaf late blight/potato-late-blight.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/1234080-Early-Blight.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/bugs-and-blight-061.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": "Tomato___healthy",
+      "single_with_crop": "Tomato___healthy",
+      "four_views_with_crop": "Tomato___healthy",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/dscn3175.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/early_blight1-150x150.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": "Tomato___Early_blight",
+      "single_with_crop": "Tomato___Early_blight",
+      "four_views_with_crop": "Tomato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/earlyblight21_.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": "Potato___Early_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/2STEM.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/2septoria-tomato.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/6447731_orig.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": "Tomato___Bacterial_spot",
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/RARZ4.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Bacterial_spot",
+      "single_with_crop": "Tomato___Bacterial_spot",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato Septoria leaf spot/sept4disease-019.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/%2320+Bacterial+Spot+and+Speck.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/Bacterial_spots563.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/Tom_Bact3.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": "Tomato___Late_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/Tom_Bact7.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": "Tomato___Septoria_leaf_spot",
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/70.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/IMG_5808.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": "Tomato___Late_blight",
+      "four_views_with_crop": "Tomato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/LateBlt09_06.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/dsc_8148cs.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/image.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": "Tomato___Late_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/D%29AlfMov.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": "Tomato___Leaf_Mold",
+      "single_with_crop": "Tomato___Leaf_Mold",
+      "four_views_with_crop": "Tomato___Leaf_Mold",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/Tomato-Mosaic-1wdr2jx-300x225.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "small"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/page_2.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/tmv-tomato-34.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/tmv-tomato-9.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": "Tomato___Late_blight",
+      "four_views_with_crop": "Tomato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/toma_TMV.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf yellow virus/17fc47.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single_with_crop": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf yellow virus/fwa2013313115151.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single": "Tomato___Tomato_mosaic_virus",
+      "single_with_crop": "Tomato___Tomato_mosaic_virus",
+      "four_views_with_crop": "Tomato___Tomato_mosaic_virus",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf yellow virus/glyphosate.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single": "Tomato___Septoria_leaf_spot",
+      "single_with_crop": "Tomato___Septoria_leaf_spot",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf/90e2c0.jpg",
+      "true_label": "Tomato___healthy",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf/DSCN1015.JPG.jpg",
+      "true_label": "Tomato___healthy",
+      "single": "Tomato___healthy",
+      "single_with_crop": "Tomato___healthy",
+      "four_views_with_crop": "Tomato___healthy",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf/IMG_1246.jpg",
+      "true_label": "Tomato___healthy",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf/Tomato59.JPG.jpg",
+      "true_label": "Tomato___healthy",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato leaf/Tomato_leaf.jpg",
+      "true_label": "Tomato___healthy",
+      "single": "Tomato___healthy",
+      "single_with_crop": "Tomato___healthy",
+      "four_views_with_crop": "Tomato___healthy",
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg",
+      "true_label": "Tomato___healthy",
+      "single": "Tomato___healthy",
+      "single_with_crop": "Tomato___healthy",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato mold leaf/50%20Leafmold%20Top.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "test/Tomato mold leaf/dscn6689.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": "Tomato___Leaf_Mold",
+      "single_with_crop": "Tomato___Leaf_Mold",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    }
+  ]
+}

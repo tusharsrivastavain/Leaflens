@@ -7,15 +7,16 @@ Usage:
     python src/generate_audio.py
 """
 import hashlib
+import json
 from pathlib import Path
 
-from advice import _ADVICE, spoken_text
+from advice import spoken_text
 
 AUDIO_DIR = Path(__file__).resolve().parent.parent / "audio"
 
 
 def audio_path(label, lang):
-    digest = hashlib.md5(f"{label}|{lang}".encode()).hexdigest()[:10]
+    digest = hashlib.sha256(f"{lang}|{spoken_text(label, lang)}".encode()).hexdigest()[:16]
     return AUDIO_DIR / f"{digest}_{lang}.mp3"
 
 
@@ -23,13 +24,17 @@ def main():
     from gtts import gTTS
 
     AUDIO_DIR.mkdir(exist_ok=True)
-    for label in _ADVICE:
+    labels = json.loads((AUDIO_DIR.parent / "models" / "labels.json").read_text())
+    for label in ["_default", *labels]:
         for lang in ("hi", "en"):
             path = audio_path(label, lang)
-            if path.exists():
+            if path.exists() and path.stat().st_size:
                 continue
             text = spoken_text(label, lang)
-            gTTS(text=text, lang=lang).save(str(path))
+            audio = b"".join(gTTS(text=text, lang=lang, timeout=10).stream())
+            if not audio:
+                raise RuntimeError(f"No speech returned for {label} ({lang})")
+            path.write_bytes(audio)
             print("wrote", path.name, "for", label, lang)
 
 

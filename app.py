@@ -16,33 +16,39 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 from advice import get_advice, spoken_text  # noqa: E402
+from field_note import CROP_NAMES, REASONS, SPREAD, field_note, read_photo  # noqa: E402
 from generate_audio import audio_path  # noqa: E402
-from infer import LeafClassifier  # noqa: E402
+from triage import CROPS, screen  # noqa: E402
 
-CONFIDENCE_THRESHOLD = 0.60
-FEEDBACK_LOG = Path(__file__).parent / "data" / "feedback_log.csv"
+ROOT = Path(__file__).resolve().parent
+FEEDBACK_LOG = ROOT / "data" / "feedback_log.csv"
+SAMPLES = ROOT / "tests" / "field_photos"
 
-st.set_page_config(page_title="LeafLens", page_icon="🍃", layout="centered")
+st.set_page_config(page_title="LeafLens", page_icon="🌿", layout="centered")
 
 
 @st.cache_resource
 def load_model():
+    from infer import LeafClassifier
+
     return LeafClassifier()
 
 
-def speak(label, lang):
-    """Return MP3 bytes: cached file if present, otherwise gTTS (needs internet)."""
+def voice(label, lang):
     cached = audio_path(label, lang)
-    if cached.exists():
-        return cached.read_bytes()
-    try:
-        from gtts import gTTS
+    if cached.exists() and cached.stat().st_size:
+        st.audio(cached.read_bytes(), format="audio/mp3")
+    elif st.button(t("Generate voice online", "ऑनलाइन आवाज़ बनाएँ"),
+                   help=t("Only the guidance text goes to Google Translate.",
+                          "केवल सलाह का पाठ Google Translate को भेजा जाता है।")):
+        try:
+            from gtts import gTTS
 
-        buf = io.BytesIO()
-        gTTS(text=spoken_text(label, lang), lang=lang).write_to_fp(buf)
-        return buf.getvalue()
-    except Exception:
-        return None
+            buf = io.BytesIO()
+            gTTS(text=spoken_text(label, lang), lang=lang, timeout=8).write_to_fp(buf)
+            st.audio(buf.getvalue(), format="audio/mp3")
+        except Exception:
+            st.info(t("Audio unavailable. Read the steps above.", "आवाज़ उपलब्ध नहीं है। ऊपर दिए गए चरण पढ़ें।"))
 
 
 def log_feedback(image_bytes, pred_label, conf, lang, was_correct):
@@ -63,92 +69,131 @@ def log_feedback(image_bytes, pred_label, conf, lang, was_correct):
         ])
 
 
-st.title("🍃 LeafLens")
-st.caption(
-    "Photograph a crop leaf and get the likely disease and what to do next, "
-    "in Hindi or English, with voice."
-)
+def t(en, hi):
+    return hi if lang == "hi" else en
 
-lang_label = st.radio("भाषा / Language", ["हिन्दी", "English"], horizontal=True)
-lang = "hi" if lang_label == "हिन्दी" else "en"
 
-source = st.radio("Photo source", ["Camera", "Upload"], horizontal=True)
-file = (
-    st.camera_input("Take a photo of one leaf")
-    if source == "Camera"
-    else st.file_uploader("Choose a leaf photo", type=["jpg", "jpeg", "png"])
-)
+def photo_input():
+    source = st.segmented_control(
+        t("Photo source", "फ़ोटो का स्रोत"), ["upload", "camera", "demo"],
+        format_func={"upload": t("Upload", "अपलोड"), "camera": t("Camera", "कैमरा"),
+                     "demo": t("Examples", "उदाहरण")}.get,
+        default="upload", key="source", width="stretch", required=True,
+    )
+    if source == "demo":
+        samples = {
+            "11": ("Tomato", t("Tomato · A", "टमाटर · A")),
+            "02": ("Tomato", t("Tomato · B", "टमाटर · B")),
+            "03": ("Tomato", t("Tomato · C", "टमाटर · C")),
+            "16": ("Corn_(maize)", t("Maize · A", "मक्का · A")),
+        }
+        choice = st.selectbox(t("Field example", "खेत का उदाहरण"), list(samples),
+                              format_func=lambda k: samples[k][1], key="example")
+        st.caption("[PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset) · Singh et al. · CC BY 4.0")
+        path = next(SAMPLES.glob(choice + "_*.jpg"), None)
+        if not path:
+            st.info(t("Example unavailable. Upload a photo.", "उदाहरण उपलब्ध नहीं है। फ़ोटो अपलोड करें।"))
+            st.stop()
+        return path.read_bytes(), samples[choice][0], True
 
-if file is not None:
-    raw_bytes = file.getvalue()
-    image = Image.open(io.BytesIO(raw_bytes))
-    st.image(image, width="stretch")
-
-    try:
-        clf = load_model()
-    except Exception as e:
-        st.error(f"Model not found. Train and export it first (see README). Details: {e}")
+    crop = st.radio(t("Which crop are you growing?", "आपकी फसल कौन सी है?"),
+                    [*CROPS, "other"], index=None, horizontal=True, key="crop",
+                    format_func=lambda c: t(*CROP_NAMES.get(c, ("Other / unsure", "अन्य / पता नहीं"))))
+    if crop == "other":
+        st.info(t("Only tomato, potato and maize are supported. Ask a local agriculture officer for help.",
+                  "केवल टमाटर, आलू और मक्का की पहचान उपलब्ध है। स्थानीय कृषि अधिकारी से सलाह लें।"))
         st.stop()
-
-    results = clf.predict(image, top_k=3)
-    top_label, top_conf = results[0]
-    raw_top_label = top_label
-
-    if top_conf < CONFIDENCE_THRESHOLD:
-        st.warning(
-            "मुझे पक्का भरोसा नहीं है। कृपया दिन की रोशनी में एक पत्ती की पास से साफ़ फ़ोटो लें।"
-            if lang == "hi"
-            else "I'm not confident about this one. Please retake a clear, close-up photo "
-                 "of a single leaf in daylight."
-        )
-        top_label = "_default"
-
-    advice = get_advice(top_label, lang)
-    st.subheader(advice["name"])
-    if top_label != "_default":
-        st.progress(min(top_conf, 1.0), text=f"Confidence: {top_conf:.0%}")
-    for step in advice["steps"]:
-        st.markdown(f"- {step}")
-    if advice.get("needs_expert_review"):
-        st.caption(
-            "नोट: यह प्रारंभिक सलाह है — कृषि विशेषज्ञ की समीक्षा बाकी है।"
-            if lang == "hi"
-            else "Note: Draft guidance — pending agricultural expert review."
-        )
-
-    audio = speak(top_label, lang)
-    if audio:
-        st.audio(audio, format="audio/mp3")
+    st.caption(t("Fill the frame with one leaf in daylight. Photos are processed on the Streamlit server.",
+                 "दिन की रोशनी में एक पत्ती को पास से दिखाएँ। फ़ोटो की जाँच Streamlit सर्वर पर होती है।"))
+    if source == "camera":
+        file = st.camera_input(t("Take a leaf photo", "पत्ती की फ़ोटो लें"), key="photo")
     else:
-        st.info("Voice output unavailable (no cached audio and no internet).")
+        file = st.file_uploader(t("Leaf photo · JPG or PNG", "पत्ती की फ़ोटो · JPG या PNG"),
+                                type=["jpg", "jpeg", "png"], key="upload", max_upload_size=12)
+    return file.getvalue() if file else None, crop, False
 
-    with st.expander("Other possibilities"):
-        for label, p in results:
-            st.write(f"{p:.0%} - {label.replace('___', ' - ').replace('_', ' ')}")
 
-    # Optional lightweight feedback logging to local CSV
-    fb_prompt = "क्या यह पहचान सही थी?" if lang == "hi" else "Did we get it right?"
-    st.write(f"**{fb_prompt}**")
-    col1, col2 = st.columns(2)
-    img_id = hashlib.sha256(raw_bytes).hexdigest()[:8]
-    with col1:
-        if st.button("👍 Yes" if lang == "en" else "👍 हाँ", key=f"fb_yes_{img_id}"):
-            log_feedback(raw_bytes, raw_top_label, top_conf, lang, True)
-            st.success("Thanks — feedback logged locally." if lang == "en" else "धन्यवाद — फ़ीडबैक सेव हो गया।")
-    with col2:
-        if st.button("👎 No" if lang == "en" else "👎 नहीं", key=f"fb_no_{img_id}"):
-            log_feedback(raw_bytes, raw_top_label, top_conf, lang, False)
-            st.info("Thanks — we'll use this to improve." if lang == "en" else "धन्यवाद — इससे मॉडल सुधारने में मदद मिलेगी।")
+def feedback(raw, result, img_id):
+    key = f"{img_id}_{result.advice_label}"
+    if st.session_state.get("last_feedback") == key:
+        st.success(t("Feedback saved.", "प्रतिक्रिया दर्ज की गई।"))
+        return
+    st.write(t("Does this match what an expert found?", "क्या यह विशेषज्ञ की पहचान से मेल खाता है?"))
+    st.caption(t("Optional. Saves the answer, image fingerprint, model result, language and time on this server.",
+                 "वैकल्पिक। जवाब, फ़ोटो की डिजिटल पहचान, मॉडल का नतीजा, भाषा और समय सर्वर पर दर्ज होंगे।"))
+    yes, no = st.columns(2)
+    agreed = yes.button(t("Yes", "हाँ"), key=f"yes_{key}", width="stretch")
+    if agreed or no.button(t("No", "नहीं"), key=f"no_{key}", width="stretch"):
+        try:
+            log_feedback(raw, *result.scores[0], lang, agreed)
+        except OSError:
+            st.warning(t("Could not save feedback.", "प्रतिक्रिया दर्ज नहीं हो सकी।"))
+        else:
+            st.session_state.last_feedback = key
+            st.rerun()
+
+
+def show_result(raw, crop, demo):
+    try:
+        image = read_photo(raw)
+    except (ValueError, OSError, Image.DecompressionBombError, SyntaxError):
+        st.error(t("Choose a readable JPEG or PNG up to 12 MB and 24 megapixels.",
+                   "12 MB और 24 मेगापिक्सेल तक की सही JPEG या PNG फ़ाइल चुनें।"))
+        return
+    if not crop:
+        st.info(t("Choose your crop above to check this leaf.", "जाँच के लिए ऊपर अपनी फसल चुनें।"))
+        return
+    image_id = hashlib.sha256(raw).hexdigest()[:12]
+    try:
+        with st.spinner(t("Checking the leaf…", "पत्ती की जाँच हो रही है…")):
+            result = screen(load_model(), image, crop)
+    except (ImportError, OSError, RuntimeError, ValueError):
+        st.error(t("Could not run the model. Check the installation and model files.",
+                   "मॉडल चल नहीं सका। इंस्टॉलेशन और मॉडल की फ़ाइलें जाँचें।"))
+        return
+    advice = get_advice(result.advice_label, lang)
+    with st.container(border=True):
+        photo, finding = st.columns([2, 3])
+        with photo:
+            st.image(image, width="stretch")
+        with finding:
+            if result.accepted:
+                st.caption(t("POSSIBLE MATCH", "संभावित पहचान"))
+                st.subheader(advice["name"])
+                score = result.scores[0][1]
+                st.progress(score, text=t(f"Model score · {score:.0%}", f"मॉडल स्कोर · {score:.0%}"))
+                st.caption(t("Even a high score can be wrong.", "ऊँचा स्कोर भी गलत हो सकता है।"))
+            else:
+                st.subheader(t("Check again", "दोबारा जाँचें"))
+                st.warning(t(*REASONS[result.reason]))
+        st.markdown(t("**What to check next**", "**अब क्या देखें**"))
+        for step in advice["steps"]:
+            st.markdown(f"- {step}")
+        if advice.get("needs_expert_review"):
+            st.caption(t("Draft guidance awaiting expert review.", "विशेषज्ञ की समीक्षा अभी बाकी है।"))
+        voice(result.advice_label, lang)
+    with st.expander(t("Take a note to an agriculture officer", "कृषि अधिकारी के लिए विवरण बनाएँ")):
+        spread = st.selectbox(t("Where do you see changes?", "बदलाव कहाँ दिखे?"), range(len(SPREAD)),
+                              format_func=lambda i: t(*SPREAD[i]), key=f"spread_{image_id}")
+        st.caption(t("Includes a smaller photo without location tags and a Hindi–English summary. You choose who sees it.",
+                     "इसमें बिना स्थान की जानकारी वाली छोटी फ़ोटो और हिन्दी-अंग्रेज़ी विवरण है। इसे आप खुद साझा कर सकते हैं।"))
+        st.download_button(t("Download field note", "विवरण डाउनलोड करें"),
+                           field_note(image, crop, result, spread, demo),
+                           file_name="LeafLens.html", mime="text/html", on_click="ignore")
+    if result.accepted and not demo:
+        feedback(raw, result, image_id)
+
+
+header, language = st.columns([3, 2], vertical_alignment="center")
+header.title("🌿 LeafLens")
+lang = language.radio("भाषा / Language", ["hi", "en"], horizontal=True, key="language",
+                      format_func={"hi": "हिन्दी", "en": "English"}.get)
+st.write(t("Check a leaf and decide what to show an expert.",
+           "पत्ती की जाँच करें और जानें कि विशेषज्ञ को क्या दिखाएँ।"))
+raw, crop, demo = photo_input()
+if raw:
+    show_result(raw, crop, demo)
 
 st.divider()
-st.caption(
-    "**Known limits:** Trained on plain-background PlantVillage images (tomato, potato, maize only); "
-    "accuracy drops on cluttered real-field photos and other crops."
-    if lang == "en"
-    else "**ज्ञात सीमाएँ:** सादे बैकग्राउंड वाली PlantVillage फ़ोटो (केवल टमाटर, आलू, मक्का) पर प्रशिक्षित; "
-         "असली खेत की फ़ोटो और अन्य फसलों पर सटीकता कम हो सकती है।"
-)
-st.caption(
-    "LeafLens is a decision-support tool, not a replacement for expert advice. "
-    "Confirm with your local Krishi Vigyan Kendra before applying any treatment."
-)
+st.caption(t("Research prototype · 17 classes across tomato, potato and maize. Field photos can mislead the model. Confirm with a Krishi Vigyan Kendra (KVK) before acting.",
+             "शोध का नमूना · टमाटर, आलू और मक्का की 17 श्रेणियाँ। खेत की फ़ोटो पर अनुमान गलत हो सकता है। कोई भी कदम उठाने से पहले कृषि विज्ञान केंद्र से पुष्टि करें।"))

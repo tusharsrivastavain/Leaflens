@@ -1,22 +1,74 @@
-# LeafLens 🍃
+# LeafLens 🌿
 
-Photograph a crop leaf, get the likely disease and what to do next as text **and Hindi/English voice**.
-Runs on a quantized 2.53 MB TFLite MobileNetV2 model with pre-generated MP3 voice files, so inference and voice playback work **fully offline** at the demo.
+**When should a leaf scanner ask for a second opinion?** On one tomato photo the model scored potato late blight above 90%. The grower knows the crop. LeafLens uses that information to catch a mismatch before it reaches the grower.
 
-Built for the Neural Nexus AI/ML Hackathon (Sustainability theme).
+LeafLens is a Hindi and English research prototype for tomato, potato and maize growers. Photograph one leaf, get a possible match or a reason to retake the photo, then take a bilingual field note to a local agriculture officer. The app runs on a laptop with a quantized 2.53 MB MobileNetV2. The model file size excludes Python, the runtime and cached speech.
 
-## How it works
+Built for the Sustainability theme of [Neural Nexus, Elevate 3.0](https://api.unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619). See the two-page Round 1 draft in [Word](docs/LeafLens-Abstract.docx) or [PDF](docs/LeafLens-Abstract.pdf). Fill in team and college details before submission.
 
+## Try it locally
+
+Use Python 3.11 for the pinned training and app dependencies. On Windows, replace `python3.11` with `py -3.11` and activate with `.venv\Scripts\Activate.ps1`.
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python src/generate_audio.py
+python -m streamlit run app.py
 ```
-Leaf photo -> MobileNetV2 (TFLite, 2.53 MB, dynamic-range quantized)
-           -> top-3 classes + confidence
-           -> confidence gate (<60% => ask user to retake + show _default advice)
-           -> bilingual advice lookup (data/advice.json)
-           -> Hindi/English voice (cached MP3 in audio/, gTTS fallback when online)
-           -> Streamlit UI + optional local feedback log (data/feedback_log.csv)
+
+Generate speech once online. This sends only the static guidance text to gTTS. The 36 cached MP3 files in `audio/` are ignored by Git. Regenerate after changing guidance. If a clip is missing, voice generation requires an explicit click and internet access. Inference works offline with a local server. A hosted Streamlit deployment needs connectivity and processes photos on that server.
+
+### 60-second demo
+
+1. **0–15 seconds** — Select English → Examples → Tomato · B. Explain how checking the crop stops an otherwise high-scoring potato suggestion.
+2. **15–30 seconds** — Select Tomato · A. Show the possible match, switch to हिन्दी, and play the cached audio. Explain that even a high score can be wrong.
+3. **30–45 seconds** — Select Tomato · C. Show the uncertain result. Open the field-note panel, record how many plants show changes and download the bilingual HTML file. Open it offline.
+4. **45–60 seconds** — Show the 86-photo comparison below. Explain how often LeafLens withheld a suggestion and how often a displayed suggestion was incorrect.
+
+![LeafLens example with observation prompts and bilingual field note](docs/app_screenshot.png)
+
+Examples come from [PlantDoc, Singh et al.](docs/field_test_sources.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example picker supplies the crop. The model runs on the actual pixels every time.
+
+## What the app checks
+
+- Select a supported crop. Other or unsure selections stop the scan. The upload path accepts JPG and PNG up to 12 MB and 24 megapixels, corrects phone orientation and checks for obvious exposure or detail problems.
+- Score all 17 classes. The winning class must belong to the selected crop and score at least 60%. The app never forces a match by rescaling scores within a crop. The model score is uncalibrated.
+- A withheld result gives a reason and retake guidance. A displayed result gives observation prompts. Always verify with a local agriculture officer or Krishi Vigyan Kendra (KVK) before acting.
+- The optional HTML field note includes a smaller image without original metadata, crop, reported spread and screening outcome. The app does not automatically send it to anyone. Visible details in the photo can still identify people or places.
+- Optional feedback on displayed, non-demo predictions records a timestamp, partial image hash, model label and score, language and response in `data/feedback_log.csv` on the server. Treat responses as user reports. Storage may be temporary on a hosting provider.
+
+## How often does the app give a wrong suggestion?
+
+Using the same shipped weights, preprocessing and runtime for all rules, we compared **86 additional PlantDoc test photos** against their dataset labels. Crop input came from the true crop for each image. This tests the case where the grower selects correctly.
+
+| Rule | Correct shown | Wrong shown | Withheld | Coverage | Correct among shown |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original score ≥60% | 32 | 19 | 35 | 51/86 | 62.7% |
+| **App with capture and crop checks** | **32** | **13** | **41** | **45/86** | **71.1%** |
+| Experiment with four views and crop check | 24 | 13 | 49 | 37/86 | 64.9% |
+
+The app withheld six additional wrong suggestions. **It still showed 13 wrong suggestions and withheld 41 of 86 results.** The correct counts by crop were tomato 13/21 shown (55 photos), potato 7/8 (10 photos), maize 12/16 (21 photos). These are exploratory results on a dataset used to choose the rule. They cannot establish performance on new farms, diagnosis accuracy in practice or any reduction in spraying.
+
+The four-view experiment required agreement between the original, a horizontal flip, a central 80% crop and its flip, with a mean score ≥60%. It looked promising on the [18 demo photos](docs/screening_demo.json) but lost eight correct answers on the [86 additional photos](docs/screening_additional.json) with no further reduction in wrong answers. The app uses the simpler rule.
+
+### Reproduce the comparison
+
+```bash
+python -m pytest tests -q
+python src/compare_screening.py
+python src/fetch_field.py
+python src/compare_screening.py --manifest data/plantdoc/additional/manifest.json --out docs/screening_additional.json
 ```
 
-## Real Results
+The fetch script uses a [pinned PlantDoc revision](https://github.com/pratikkayal/PlantDoc-Dataset/tree/5467f6012d78d1c446145d5f582da6096f852ae8), the 13 folder mappings from [the demo manifest](tests/field_photos/manifest.json), and Git blob IDs. Of 111 candidate test files, 86 remained after excluding exact matches with the PlantDoc training split, demo images and repeat test files. This does not rule out near-duplicates, label errors or overlap with PlantVillage. Images stay in the ignored `data/plantdoc/` directory. [Dataset attribution](docs/field_test_sources.md).
+
+The comparison ran locally on Windows with Python 3.13.3, TensorFlow 2.21.0, NumPy 2.4.3 and Pillow 12.3.0. Streamlit 1.61.1 was used for browser tests. These differ from the original training pins. The local single-image run got **6/18** first choices right versus **7/18** in the archived report. Scores can shift across environments. Each new comparison records its model checksum and runtime versions.
+
+## Original training and evaluation
+
+The following archived results describe the model and original score-only rule. The plots predate the crop check.
 
 Trained on the **17 Tomato, Potato, and Maize classes** from the official [spMohanty/PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) (`raw/color/`, **24,164 images**: 19,332 train / 4,832 validation; crop scope chosen to fit laptop CPU compute and cover three core Indian staple crops with healthy classes for every crop).
 
@@ -35,7 +87,7 @@ For real-world robustness, we evaluated on **18 held-out field photos** from the
 | Accepted accuracy (`conf >= 60%`) | `5/16 (0.3125)` | **`5/10 (0.5000)`** |
 | Domain gap (PV val - field top-1) | `0.5383` (53.83 pp) | `0.5261` (52.61 pp) |
 
-The field-adapted model is shipped in `models/leaflens.tflite` because it lifts field top-3 recall by **+33.33 percentage points** (`10/18 -> 16/18`) and improves confidence calibration on cluttered photos (`5/16 -> 5/10` accepted accuracy) with only a 1.23 pp drop on PlantVillage validation.
+The field-adapted model is shipped in `models/leaflens.tflite` because it lifts field top-3 recall by **+33.33 percentage points** (`10/18 -> 16/18`) and increases the fraction correct among displayed predictions on this small set (`5/16 -> 5/10` accepted accuracy) with only a 1.23 pp drop on PlantVillage validation.
 
 ### TFLite Quantization Verification (n=300 validation images)
 
@@ -61,48 +113,12 @@ The field-adapted model is shipped in `models/leaflens.tflite` because it lifts 
 ![Per-Class Validation F1](docs/per_class_f1.png)
 ![Validation Confusion Matrix](docs/confusion_matrix.png)
 
-> **App screenshot**: Live browser automation was not available in the build environment (`chrome_devtools` MCP unavailable). After running `streamlit run app.py`, capture a screenshot and save it to `docs/app_screenshot.png` to display here.
+### CLI and Docker
 
-## Setup
-
-Python `3.11` is recommended (`tensorflow==2.18.1` requires Python `>=3.10`).
-
-```bash
-python3.11 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-### Offline Demo (using included `models/leaflens.tflite`)
-
-Pre-generate cached Hindi & English voice files **once while online** (`audio/` is gitignored):
-
-```bash
-python src/generate_audio.py
-```
-
-Then run completely offline:
-
-```bash
-streamlit run app.py
-```
-
-Quick CLI inference test:
+The CLI prints raw predictions without app safeguards. Docker attempts online speech generation during the build. Check the cache before an offline event.
 
 ```bash
 python src/infer.py tests/field_photos/14_Potato___Late_blight.jpg
-```
-
-Run tests:
-
-```bash
-pytest tests/test_leaflens.py -v
-```
-
-### Optional: Run with Docker
-
-Ensure `audio/` has been generated first, then:
-
-```bash
 docker build -t leaflens .
 docker run -p 8501:8501 leaflens
 ```
@@ -133,46 +149,33 @@ docker run -p 8501:8501 leaflens
    python src/eval_field.py --tflite models/leaflens.tflite
    ```
 
-## 60-Second Hackathon Demo Script
+## What remains to validate
 
-1. **Hook (10s)**: "Smallholder farmers lose crops when early leaf disease goes unnoticed — and rural fields often have weak internet and English-only apps. LeafLens runs fully offline on a 2.53 MB model and speaks Hindi advice."
-2. **High-confidence demo (20s)**: Turn Wi-Fi off. Keep **हिन्दी** selected, upload `tests/field_photos/11_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg` (or `16_Corn_maize___Common_rust_.jpg`). Point out the Hindi disease name, confidence bar, non-prescriptive steps mentioning KVK, and click play on the **cached Hindi MP3**. Toggle to **English** to show instant bilingual switching.
-3. **Safety gate demo (15s)**: Upload `tests/field_photos/01_Tomato___Late_blight.jpg` (cluttered leaf, `<60%` confidence). Show the yellow retake warning and `_default` safe guidance — then open **Other possibilities** to show top-3 recall.
-4. **Honesty & next steps (15s)**: Show `docs/field_robustness_comparison.png`. State honestly: PlantVillage validation is **91.49%**, while real-field top-1 is **38.89%** (top-3 **88.89%**). Point out the **Known limits** line and the **Did we get it right?** feedback logger for collecting field data safely.
+- The quality checks catch obvious capture failures. They cannot verify that a photo contains a leaf, identify every unsupported crop or detect all blur.
+- Model classes are imbalanced. PlantVillage has 152 healthy potato images and 5,357 tomato yellow leaf curl images. Guidance still needs agricultural and language review.
+- **Proposed 24-hour extension** — Collect a second photograph from another angle and preserve both for expert review. Measure coverage and wrong suggestions on the same independently labelled plants. Transformed copies of a single photo cannot establish whether a second capture helps.
 
-## Important Limitations
-
-- **Domain shift**: PlantVillage uses plain backgrounds; real-field top-1 accuracy drops by 52.61 pp on cluttered PlantDoc test photos (`91.49%` vs `38.89%`). Top-3 recall (`88.89%`) and the `<60%` confidence gate help mitigate risky guesses, not eliminate them.
-- **Crop scope**: Only 17 classes covering tomato, potato, and maize. Other crops are out-of-distribution.
-- **Class imbalance**: e.g. `Potato___healthy` has 152 PlantVillage images vs. 5,357 for `Tomato___Tomato_Yellow_Leaf_Curl_Virus`.
-- **Advice review**: Newly added Tomato/Maize entries in `data/advice.json` are flagged `"needs_expert_review": true`. Advice is general guidance only, never gives pesticide doses, and always directs users to confirm with a local agriculture officer or Krishi Vigyan Kendra (KVK).
-
-## Future Work
-
-- **More crops & diseases**: Expand beyond tomato, potato, and maize to rice, wheat, cotton, chilli, and pulses with balanced real-field data.
-- **Regional languages**: Add Marathi, Telugu, Tamil, Bengali, Punjabi, and Kannada advice and offline TTS (e.g. Piper / Indic-TTS).
-- **On-device Android app**: Ship the 2.53 MB TFLite model inside a Flutter/Kotlin app with camera framing guidance and local SQLite feedback sync.
-- **Better field robustness**: Field-background segmentation, temperature scaling for better confidence calibration, and active learning from KVK-verified farmer submissions.
-
-## Project Layout
+## Project layout
 
 ```
-app.py                  Streamlit UI (camera/upload, bilingual toggle, voice, gate, feedback log)
-Dockerfile              Optional container build
-src/train.py            Two-phase MobileNetV2 transfer learning (+ optional field-photo mix)
-src/evaluate.py         Validation plots (confusion matrix, per-class F1) & top-5 confusions
-src/export_tflite.py    Dynamic-range TFLite quantization
-src/verify_tflite.py    Keras vs TFLite agreement & size check
-src/eval_field.py       Held-out real-field photo evaluation
-src/infer.py            Offline TFLite inference wrapper (tflite_runtime -> TF Lite fallback)
-src/advice.py           Bilingual advice lookup
-src/generate_audio.py   Pre-generate cached Hindi/English MP3s
-data/advice.json        Bilingual advice (17 trained classes + 3 extra + _default)
-models/                 Shipped models/leaflens.tflite (2.53 MB), labels.json, metrics.json
-docs/                   Plots, JSON summaries, and field_test_sources.md
-tests/                  Pytest suite + 18 CC BY 4.0 field test photos
+app.py                     Streamlit workflow and optional feedback
+src/triage.py              Photo checks and decision rule
+src/field_note.py          Upload handling and printable bilingual HTML
+src/infer.py               Shared TFLite inference wrapper
+src/advice.py              Bilingual advice lookup in data/advice.json
+src/generate_audio.py      Cache voice by content and language
+src/fetch_field.py         Additional PlantDoc test set preparation
+src/compare_screening.py   Same-runtime comparison of three decision rules
+src/train.py               MobileNetV2 transfer learning and field adaptation
+src/evaluate.py            Validation metrics and plots
+src/export_tflite.py       Dynamic-range quantization
+src/verify_tflite.py       Keras and TFLite agreement
+src/eval_field.py          Original score-only field evaluation
+models/                    Shipped TFLite, labels and metrics
+docs/                      Round 1 draft, benchmark reports and image attribution
+tests/                     Pytest suite and 18 PlantDoc demo images
 ```
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Source code is MIT licensed. See [LICENSE](LICENSE) and [PlantDoc image credits](docs/field_test_sources.md).

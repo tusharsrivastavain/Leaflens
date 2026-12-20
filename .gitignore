@@ -9,3 +9,4 @@ models/*.keras
 audio/
 .DS_Store
 .pytest_cache/
+pytest-cache-files-*/

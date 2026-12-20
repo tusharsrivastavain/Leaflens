@@ -1,5 +1,6 @@
 """Pytest suite for LeafLens core logic."""
 import json
+import io
 import re
 import sys
 from pathlib import Path
@@ -14,15 +15,9 @@ sys.path.insert(0, str(ROOT / "src"))
 from advice import _ADVICE, get_advice, spoken_text  # noqa: E402
 from infer import IMG_SIZE, LeafClassifier  # noqa: E402
 
-CONFIDENCE_THRESHOLD = 0.60
-
-
-def apply_confidence_gate(results, threshold=CONFIDENCE_THRESHOLD):
-    """Mirror app.py confidence gate logic."""
-    top_label, top_conf = results[0]
-    if top_conf < threshold:
-        return "_default", True
-    return top_label, False
+from triage import decide, screen  # noqa: E402
+from field_note import field_note, read_photo  # noqa: E402
+from compare_screening import summarize  # noqa: E402
 
 
 def test_advice_json_has_default_and_bilingual_fields():
@@ -129,6 +124,60 @@ def test_tflite_inference_output_shape_and_probabilities():
     ],
 )
 def test_confidence_gate(results, expected_label, expected_flagged):
-    label, flagged = apply_confidence_gate(results)
-    assert label == expected_label
-    assert flagged is expected_flagged
+    result = decide(results, results[0][0].partition("___")[0])
+    assert result.advice_label == expected_label
+    assert result.accepted is not expected_flagged
+
+
+@pytest.mark.parametrize("size,value,reason", [
+    ((64, 64), 100, "small"), ((200, 200), 0, "dark"),
+    ((200, 200), 255, "bright"), ((200, 200), 100, "detail"),
+])
+def test_bad_captures_stop_before_prediction(size, value, reason):
+    img = Image.new("L", size, value)
+    assert screen(None, img, "Tomato").reason == reason
+    assert screen(None, img, "Wheat").reason == "unsupported"
+
+
+def test_mismatch_never_forces_a_same_crop_label_or_leaks_disease():
+    result = decide([("Potato___Late_blight", .91), ("Tomato___Late_blight", .09)], "Tomato")
+    assert result.reason == "crop" and result.advice_label == "_default" and not result.scores
+    note = field_note(Image.new("RGB", (120, 120)), "Tomato", result, 1)
+    assert "blight" not in note.lower()
+    assert "एक पत्ती" in note and "Tomato" in note and "data:image/jpeg" in note
+
+
+def test_upload_rotation_metadata_and_invalid_image():
+    raw = io.BytesIO()
+    exif = Image.Exif()
+    exif[274] = 6
+    exif[270] = "private"
+    Image.new("RGB", (120, 180)).save(raw, "JPEG", exif=exif)
+    image = read_photo(raw.getvalue())
+    assert image.size == (180, 120) and not image.getexif()
+    with pytest.raises(OSError):
+        read_photo(b"not an image")
+
+
+def test_comparison_counts_wrong_and_withheld_separately():
+    rows = [{"true_label": "a", "p": value} for value in ["a", "b", None]]
+    assert summarize(rows, "p") == dict(shown=2, correct=1, wrong=1, withheld=1,
+                                      coverage=2/3, accuracy_when_shown=0.5)
+    assert summarize(rows[-1:], "p")["accuracy_when_shown"] is None
+
+
+def test_example_routes_and_language_switch():
+    from streamlit.testing.v1 import AppTest
+
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
+    assert not app.exception
+    app.radio(key="language").set_value("en").run()
+    app.segmented_control(key="source").set_value("demo").run()
+    assert not app.exception
+    assert any("Yellow leaf curl" in s.value for s in app.subheader)
+    app.selectbox(key="example").set_value("02").run()
+    assert "disagree" in app.warning[0].value
+    app.selectbox(key="example").set_value("03").run()
+    assert "closer" in app.warning[0].value
+    app.radio(key="language").set_value("hi").run()
+    assert not app.exception and "पहचान" in app.warning[0].value

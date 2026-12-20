@@ -11,6 +11,8 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app.py .
+COPY .streamlit/config.toml .streamlit/config.toml
+COPY tests/field_photos/ tests/field_photos/
 COPY src/ src/
 COPY data/advice.json data/advice.json
 COPY models/ models/

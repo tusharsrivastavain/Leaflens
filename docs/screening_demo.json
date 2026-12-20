@@ -1,0 +1,187 @@
+{
+  "model_sha256": "ddc0032e55f7b8d1d3502e8535b7f323bd0fbb030543949d4a50295d0350b035",
+  "runtime": "tensorflow",
+  "runtime_version": "2.21.0",
+  "pillow": "12.3.0",
+  "threshold": 0.6,
+  "crop_input": "correct crop assumed from manifest",
+  "plantdoc_revision": null,
+  "count": 18,
+  "reasons": {
+    "crop": 3,
+    "weak": 6,
+    "match": 9
+  },
+  "policies": {
+    "single": {
+      "shown": 11,
+      "correct": 6,
+      "wrong": 5,
+      "withheld": 7,
+      "coverage": 0.6111111111111112,
+      "accuracy_when_shown": 0.5454545454545454
+    },
+    "single_with_crop": {
+      "shown": 9,
+      "correct": 6,
+      "wrong": 3,
+      "withheld": 9,
+      "coverage": 0.5,
+      "accuracy_when_shown": 0.6666666666666666
+    },
+    "four_views_with_crop": {
+      "shown": 7,
+      "correct": 6,
+      "wrong": 1,
+      "withheld": 11,
+      "coverage": 0.3888888888888889,
+      "accuracy_when_shown": 0.8571428571428571
+    }
+  },
+  "photos": [
+    {
+      "photo": "01_Tomato___Late_blight.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "02_Tomato___Late_blight.jpg",
+      "true_label": "Tomato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "03_Tomato___Early_blight.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "04_Tomato___Early_blight.jpg",
+      "true_label": "Tomato___Early_blight",
+      "single": "Tomato___Early_blight",
+      "single_with_crop": "Tomato___Early_blight",
+      "four_views_with_crop": "Tomato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "05_Tomato___healthy.jpg",
+      "true_label": "Tomato___healthy",
+      "single": "Tomato___healthy",
+      "single_with_crop": "Tomato___healthy",
+      "four_views_with_crop": "Tomato___healthy",
+      "reason": "match"
+    },
+    {
+      "photo": "06_Tomato___healthy.jpg",
+      "true_label": "Tomato___healthy",
+      "single": "Tomato___Early_blight",
+      "single_with_crop": "Tomato___Early_blight",
+      "four_views_with_crop": "Tomato___Early_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "07_Tomato___Leaf_Mold.jpg",
+      "true_label": "Tomato___Leaf_Mold",
+      "single": "Tomato___Early_blight",
+      "single_with_crop": "Tomato___Early_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "08_Tomato___Septoria_leaf_spot.jpg",
+      "true_label": "Tomato___Septoria_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "09_Tomato___Bacterial_spot.jpg",
+      "true_label": "Tomato___Bacterial_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "10_Tomato___Tomato_mosaic_virus.jpg",
+      "true_label": "Tomato___Tomato_mosaic_virus",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "11_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg",
+      "true_label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "single_with_crop": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "four_views_with_crop": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "reason": "match"
+    },
+    {
+      "photo": "12_Potato___Early_blight.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    },
+    {
+      "photo": "13_Potato___Early_blight.jpg",
+      "true_label": "Potato___Early_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": null,
+      "reason": "match"
+    },
+    {
+      "photo": "14_Potato___Late_blight.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Potato___Late_blight",
+      "single_with_crop": "Potato___Late_blight",
+      "four_views_with_crop": "Potato___Late_blight",
+      "reason": "match"
+    },
+    {
+      "photo": "15_Potato___Late_blight.jpg",
+      "true_label": "Potato___Late_blight",
+      "single": "Tomato___Late_blight",
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "crop"
+    },
+    {
+      "photo": "16_Corn_maize___Common_rust_.jpg",
+      "true_label": "Corn_(maize)___Common_rust_",
+      "single": "Corn_(maize)___Common_rust_",
+      "single_with_crop": "Corn_(maize)___Common_rust_",
+      "four_views_with_crop": "Corn_(maize)___Common_rust_",
+      "reason": "match"
+    },
+    {
+      "photo": "17_Corn_maize___Northern_Leaf_Blight.jpg",
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "single": "Corn_(maize)___Northern_Leaf_Blight",
+      "single_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "four_views_with_crop": "Corn_(maize)___Northern_Leaf_Blight",
+      "reason": "match"
+    },
+    {
+      "photo": "18_Corn_maize___Cercospora_leaf_spot_Gray_leaf_spot.jpg",
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "single": null,
+      "single_with_crop": null,
+      "four_views_with_crop": null,
+      "reason": "weak"
+    }
+  ]
+}
