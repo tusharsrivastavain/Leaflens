@@ -15,7 +15,13 @@ COPY .streamlit/config.toml .streamlit/config.toml
 COPY tests/field_photos/ tests/field_photos/
 COPY src/ src/
 COPY data/advice.json data/advice.json
+COPY data/review/ data/review/
 COPY models/ models/
+
+# Opt in at build time. Scans never download models or send pictures to a model API.
+ARG FIELD_CHECK=0
+COPY requirements-field.txt .
+RUN if [ "$FIELD_CHECK" = "1" ]; then pip install --no-cache-dir -r requirements-field.txt && python src/field_model.py; fi
 
 # Pre-generate cached Hindi/English MP3s during image build (falls back to empty dir if offline)
 RUN mkdir -p audio && (python src/generate_audio.py || true)

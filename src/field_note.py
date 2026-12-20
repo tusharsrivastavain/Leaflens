@@ -39,14 +39,17 @@ def read_photo(raw):
         return image
 
 
-def field_note(image, crop, result, spread, demo=False):
+def field_note(image, crop, result, spread, demo=False, disagreement=False):
     """Embed only resampled pixels. No original filename, location tags or scripts."""
     preview = image.copy()
     preview.thumbnail((900, 680))
     buf = io.BytesIO()
     preview.save(buf, "JPEG", quality=87)
     data = base64.b64encode(buf.getvalue()).decode("ascii")
-    if result.accepted:
+    if disagreement:
+        finding = ("Models disagree. Please assess independently. / "
+                   "दोनों मॉडल के अनुमान अलग हैं। कृपया स्वतंत्र रूप से जाँच करें।")
+    elif result.accepted:
         names = [get_advice(result.advice_label, lang)["name"] for lang in ("en", "hi")]
         finding = "Possible match / संभावित पहचान · " + " / ".join(names)
     else:

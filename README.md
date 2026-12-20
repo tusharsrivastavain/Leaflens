@@ -1,10 +1,14 @@
 # LeafLens 🌿
 
-**When should a leaf scanner ask for a second opinion?** On one tomato photo the model scored potato late blight above 90%. The grower knows the crop. LeafLens uses that information to catch a mismatch before it reaches the grower.
+**One agriculture officer has time for five reviews. Which AI suggestions should they check?**
 
-LeafLens is a Hindi and English research prototype for tomato, potato and maize growers. Photograph one leaf, get a possible match or a reason to retake the photo, then take a bilingual field note to a local agriculture officer. The app runs on a laptop with a quantized 2.53 MB MobileNetV2. The model file size excludes Python, the runtime and cached speech.
+LeafLens helps a field worker choose which AI suggestions to double-check with an agriculture officer. A second classifier scores the first model's suggestion. The worker can prioritize the weakest support or give every crop a turn. The officer can open a single offline file and return an independent assessment without seeing either AI answer.
 
-Built for the Sustainability theme of [Neural Nexus, Elevate 3.0](https://api.unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619). See the two-page Round 1 draft in [Word](docs/LeafLens-Abstract.docx) or [PDF](docs/LeafLens-Abstract.pdf). Fill in team and college details before submission.
+The Hindi and English prototype covers tomato, potato and maize. Photograph one leaf to get a possible match or a reason to retake the photo. The app runs on a laptop with a quantized 2.53 MB MobileNetV2. The model file size excludes Python, the runtime and cached speech.
+
+Built for the Sustainability theme of [Neural Nexus, Elevate 3.0](https://api.unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619). See the new two-page review proposal in [Word](docs/LeafLens-Review-Abstract.docx) or [PDF](docs/LeafLens-Review-Abstract.pdf). Fill in team and college details before submission. The [original single-scan proposal](docs/LeafLens-Abstract.pdf) is also available.
+
+![The second model selects five cases for review](docs/field_check.png)
 
 ## Try it locally
 
@@ -20,7 +24,75 @@ python -m streamlit run app.py
 
 Generate speech once online. This sends only the static guidance text to gTTS. The 36 cached MP3 files in `audio/` are ignored by Git. Regenerate after changing guidance. If a clip is missing, voice generation requires an explicit click and internet access. Inference works offline with a local server. A hosted Streamlit deployment needs connectivity and processes photos on that server.
 
-### 60-second demo
+### Optional live second model
+
+The review replay includes the [stored second-model scores](data/review/field_support.json). It works immediately after the basic setup. To enable the live check on new photos too, install the extra runtime and download the encoder once while online.
+
+```bash
+python -m pip install -r requirements-field.txt
+python src/field_model.py
+```
+
+Restart Streamlit after setup. Docker builds can use `docker build --build-arg FIELD_CHECK=1 -t leaflens .`. The default build keeps the original scanner. The extra model uses a [24.4 MB quantized ONNX encoder](https://huggingface.co/onnx-community/dinov2-small-ONNX/blob/main/onnx/model_quantized.onnx) based on [Meta's DINOv2 Small](https://huggingface.co/facebook/dinov2-small) and a local [classification head](models/field_head.npz). The download script checks the encoder's SHA-256. Photos stay on the Streamlit server during inference.
+
+Try **English → Examples → Tomato · D**. In the local run, MobileNet scored early blight at 89.9%. The second model gave the same suggestion 0.7%. The screen shows the original hypothesis and a warning. The text and audio switch to retake and referral guidance, and the note asks for an independent assessment. Neither score is a calibrated probability that a disease is present.
+
+The second model covers 13 classes. It cannot assess healthy maize or potato, tomato target spot or tomato spider mites. The original 17-class scanner still handles those categories. If a case in the desk has no second-model score, the desk uses entropy for that batch. Both models learned from PlantDoc, so they can make the same mistake.
+
+### 60-second review demo
+
+1. Open **English → Review desk → PlantDoc replay**. Leave five slots available. All five go to tomato when LeafLens ranks by uncertainty alone.
+2. Enable **Check with a second model**. The queue selects five disagreements with PlantDoc, up from two. They are all tomato. Enable **Give each crop a turn first** to include potato and maize as well. This selects three disagreements in five reviews. At 20 slots, both second-model queues select ten.
+3. Return to five slots. Open **Send for independent review offline** and download the form. Open it in a browser without internet, pick a response such as “Request a new photo” and save the JSON reply. [A prebuilt five-case form](docs/LeafLens-Review-Demo.html) uses the original entropy ranking with crop coverage.
+4. Import the reply in the same desk. Show the side-by-side result or a follow-up request. A disagreement needs investigation. The reviewer's identity is unverified and answers never update the model.
+
+### Use your own scans
+
+After a possible match on a camera or uploaded photo, choose **Add to the review desk → Add this scan**. Repeat for additional cases. Open **Review desk → My scans**. Only selected scans enter the queue. Withheld results follow the existing retake and referral workflow. The desk audits AI suggestions and does not decide who qualifies for agricultural advice.
+
+Up to 45 scans and their answers stay in the current Streamlit session. Keep it open until you import the replies. A refresh or restart can lose the queue. The desk re-encodes each photo at up to 800 pixels on its longest side, removes metadata and deduplicates identical previews of the same crop. Visible information can still identify people or farms. Ask permission before sharing. Clearing the desk does not remove downloaded files.
+
+The offline form sorts by case ID, contains the crop-specific list of choices, and omits rankings, scores, original filenames and AI or dataset answers. Its JavaScript saves choices and case IDs to a local file. The app checks the workspace, IDs and allowable choices on import. It rejects a conflicting batch until the previous assessments are cleared. The separate single-scan field note shows the AI result unless it was withheld or the models disagree.
+
+### What the review experiment measures
+
+Of the 86 photos below, the app showed 45 suggestions. The full benchmark retains all 45. We manually excluded one teaching slide containing a diagnosis and five stock-watermarked images from the hands-on exercise. That leaves 39 cases with 11 differences between model and dataset labels. See the [stored outputs, image sources and exclusions](data/review/manifest.json). We examined this set while developing the ranking. This replay measures which disagreements get selected, without assuming that an officer would correct them.
+
+| Pool and slots | Lowest top score | Highest entropy | Least second-model support | One per crop, then least support | Random expectation |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All 45, review 5 | 2 | 3 | 5 | 3 | 1.44 |
+| Exercise 39, review 5 | 2 | 2 | 5 | 3 | 1.41 |
+| Exercise 39, review 10 | 3 | 4 | 8 | 7 | 2.82 |
+| Exercise 39, review 20 | 6 | 6 | 10 | 10 | 5.64 |
+
+Shannon entropy uses all 17 scores, summing `-p × log₂(p)` for positive scores. A dispersed distribution gets priority. More possible classes for one crop can influence this ranking. The second ranking instead puts the lowest DINOv2 score for MobileNet's chosen class first. The crop option takes one case per crop in priority order while slots last, then fills the rest by the selected rule. Random expectation equals slots × mismatches ÷ pool size. The reference disease only enters after ranking. The experiment assumes correct grower crop identification.
+
+The replay runs without downloading data. To regenerate it from the original images, run `python src/fetch_field.py` and then `python src/build_review.py`. The [PlantDoc](docs/field_test_sources.md) previews by Singh et al. are resized and re-encoded under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### Why use the second model for review?
+
+On 86 photos, requiring agreement reduced mismatches but lost correct suggestions. The app retains the original possible match for auditing and flags conflicts. The [model comparison](docs/field_comparison.json) includes both sets, predictions, checksums and every review budget.
+
+| Experiment | Correct | Wrong | Withheld |
+| --- | ---: | ---: | ---: |
+| MobileNet crop check | 32 | 13 | 41 |
+| DINOv2 classifier alone | 30 | 5 | 51 |
+| Mean scores | 29 | 7 | 50 |
+| Same top class and mean score ≥60% | 29 | 4 | 53 |
+
+All 86 references fall inside the smaller classifier's 13 classes. The separate 18-photo demo had six correct suggestions and four wrong with DINOv2 alone versus six correct and three wrong with MobileNet. The tests are exploratory. Choosing review cases on this dataset cannot establish how many actual errors an officer would correct on a new farm.
+
+To reproduce, complete the optional live setup and prepare the replay first. Then run the following commands from the project root.
+
+```bash
+python src/fetch_training.py
+python src/train_field.py
+python src/compare_models.py
+```
+
+Training uses approximately 395 MB of PlantDoc training photos, kept outside Git. The fetch step checked file hashes and excluded exact test overlap, duplicate content and conflicting labels. The training script compares perceptual hashes in both orientations. At a Hamming distance of six or less, it removed 44 near matches within training and five near test matches, leaving 1,170 photos. This heuristic can miss copies or remove unrelated photos. We fit logistic regression on normalized class-token and mean patch features from a frozen encoder. Five training folds determined regularization by log loss. See [training results](docs/field_training.json). The recorded run used ONNX Runtime 1.31.0 and scikit-learn 1.9.0 on CPU.
+
+### Alternative single-scan demo
 
 1. **0–15 seconds** — Select English → Examples → Tomato · B. Explain how checking the crop stops an otherwise high-scoring potato suggestion.
 2. **15–30 seconds** — Select Tomato · A. Show the possible match, switch to हिन्दी, and play the cached audio. Explain that even a high score can be wrong.
@@ -172,6 +244,11 @@ app.py                     Streamlit workflow and optional feedback
 src/triage.py              Photo checks and decision rule
 src/explain.py             Optional blur sensitivity map
 src/field_note.py          Upload handling and printable bilingual HTML
+src/review.py              Ranking and replay comparison
+src/review_ui.py           Session queue and returned assessments
+src/review_packet.py       Offline form export and reply validation
+src/review_form.html       Bilingual standalone review form
+src/build_review.py        Rebuild the PlantDoc replay and demo form
 src/infer.py               Shared TFLite inference wrapper
 src/advice.py              Bilingual advice lookup in data/advice.json
 src/generate_audio.py      Cache voice by content and language

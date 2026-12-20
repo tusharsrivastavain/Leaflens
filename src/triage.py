@@ -51,4 +51,5 @@ def screen(classifier, image, crop):
     issue = photo_issue(image)
     if issue:
         return Screening(issue)
-    return decide(classifier.predict(image, top_k=3), crop)
+    # Preserve the whole distribution for review ordering, without a second inference.
+    return decide(classifier.predict(image, top_k=len(classifier.labels)), crop)

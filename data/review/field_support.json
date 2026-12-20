@@ -1,0 +1,187 @@
+{
+  "mobile_sha256": "ddc0032e55f7b8d1d3502e8535b7f323bd0fbb030543949d4a50295d0350b035",
+  "encoder_sha256": "7cfc69bd1874d20b9dbecdab057f21aeac7b90c2f560bd0fb66af86c78024f62",
+  "head_sha256": "3609ce51ae06ad76692cb1c2d12bbf07e6cca3747922537c6fef8c83c8a9c547",
+  "cases": {
+    "1188959AD47B": {
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "score": 0.6029512882232666
+    },
+    "48B486E2BFE3": {
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "score": 0.3025704026222229
+    },
+    "2FD8C7936885": {
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "score": 0.47237905859947205
+    },
+    "4B18D6F2248D": {
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "score": 0.7662917375564575
+    },
+    "556E3D365705": {
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "score": 0.722828209400177
+    },
+    "4E2B4E9C8BC7": {
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "score": 0.6605154275894165
+    },
+    "A9BC743FF4E9": {
+      "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "score": 0.9638071060180664
+    },
+    "B72EEE9E28DC": {
+      "label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "score": 0.36724695563316345
+    },
+    "ED18B715A2EF": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.8529939651489258
+    },
+    "2FDD6F0C98A2": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.9310004115104675
+    },
+    "9C198CF4315E": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.894385814666748
+    },
+    "CA82144CE938": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.8619330525398254
+    },
+    "E7CFFB2171A0": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.9800115823745728
+    },
+    "985445023D3E": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.9836054444313049
+    },
+    "04767E6D9C28": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.880185067653656
+    },
+    "62538758E0C6": {
+      "label": "Corn_(maize)___Common_rust_",
+      "score": 0.5616130232810974
+    },
+    "4AA6EF8505D9": {
+      "label": "Potato___Early_blight",
+      "score": 0.7719180583953857
+    },
+    "6EB10F1BFF4A": {
+      "label": "Potato___Early_blight",
+      "score": 0.2964404225349426
+    },
+    "8B9F4312B758": {
+      "label": "Potato___Early_blight",
+      "score": 0.5634015798568726
+    },
+    "BA3F780E45F6": {
+      "label": "Potato___Late_blight",
+      "score": 0.40137481689453125
+    },
+    "82947630006E": {
+      "label": "Potato___Early_blight",
+      "score": 0.8032156825065613
+    },
+    "E6AC53A58F78": {
+      "label": "Potato___Late_blight",
+      "score": 0.8207962512969971
+    },
+    "30953A861B08": {
+      "label": "Potato___Late_blight",
+      "score": 0.7059617042541504
+    },
+    "46948F7C0A02": {
+      "label": "Potato___Late_blight",
+      "score": 0.6616300344467163
+    },
+    "8D7B77245197": {
+      "label": "Tomato___healthy",
+      "score": 0.09118083119392395
+    },
+    "04C6931BDE69": {
+      "label": "Tomato___Early_blight",
+      "score": 0.4771544933319092
+    },
+    "D095578EB13C": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.6035434603691101
+    },
+    "1C4336811CFC": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.8956085443496704
+    },
+    "44650E3292C5": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.6657384634017944
+    },
+    "831A00F0BB98": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.5885297060012817
+    },
+    "EF6BEC6F15A4": {
+      "label": "Tomato___Bacterial_spot",
+      "score": 0.09705173224210739
+    },
+    "D9563E6A1EBB": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.7054009437561035
+    },
+    "29F0A949FE61": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.6509900689125061
+    },
+    "F88A528177A5": {
+      "label": "Tomato___Late_blight",
+      "score": 0.0033324307296425104
+    },
+    "23089C88E331": {
+      "label": "Tomato___Late_blight",
+      "score": 0.5452678799629211
+    },
+    "EC29EC4E82F9": {
+      "label": "Tomato___Late_blight",
+      "score": 0.9227275848388672
+    },
+    "564B4362F817": {
+      "label": "Tomato___Leaf_Mold",
+      "score": 0.6592978239059448
+    },
+    "80891E5F6440": {
+      "label": "Tomato___Late_blight",
+      "score": 0.06614821404218674
+    },
+    "8FBD1E06F202": {
+      "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "score": 0.8546792268753052
+    },
+    "060B79EED151": {
+      "label": "Tomato___Tomato_mosaic_virus",
+      "score": 0.16647149622440338
+    },
+    "3056B88FC143": {
+      "label": "Tomato___Septoria_leaf_spot",
+      "score": 0.0687776729464531
+    },
+    "78988A4DE563": {
+      "label": "Tomato___healthy",
+      "score": 0.5999040007591248
+    },
+    "01D33218FAF8": {
+      "label": "Tomato___healthy",
+      "score": 0.16308008134365082
+    },
+    "F5E5ADFD7D9D": {
+      "label": "Tomato___healthy",
+      "score": 0.7886971235275269
+    },
+    "FCC543841ED4": {
+      "label": "Tomato___Leaf_Mold",
+      "score": 0.8436071276664734
+    }
+  }
+}

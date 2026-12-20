@@ -1,0 +1,69 @@
+{
+  "encoder_sha256": "7cfc69bd1874d20b9dbecdab057f21aeac7b90c2f560bd0fb66af86c78024f62",
+  "classes": {
+    "Potato___Early_blight": 99,
+    "Tomato___healthy": 55,
+    "Tomato___Early_blight": 70,
+    "Corn_(maize)___Northern_Leaf_Blight": 171,
+    "Corn_(maize)___Common_rust_": 105,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 67,
+    "Tomato___Bacterial_spot": 96,
+    "Tomato___Leaf_Mold": 84,
+    "Potato___Late_blight": 90,
+    "Tomato___Late_blight": 95,
+    "Tomato___Tomato_mosaic_virus": 44,
+    "Tomato___Septoria_leaf_spot": 133,
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 61
+  },
+  "photos": 1170,
+  "near_duplicates_removed": {
+    "similar_to_train": 44,
+    "similar_to_test": 5
+  },
+  "folds": 5,
+  "trials": [
+    {
+      "C": 0.5,
+      "log_loss": 1.3092539310455322,
+      "correct": 692,
+      "shown": 188,
+      "shown_correct": 172
+    },
+    {
+      "C": 2,
+      "log_loss": 1.1052381992340088,
+      "correct": 731,
+      "shown": 377,
+      "shown_correct": 323
+    },
+    {
+      "C": 8,
+      "log_loss": 1.0503911972045898,
+      "correct": 723,
+      "shown": 605,
+      "shown_correct": 475
+    },
+    {
+      "C": 32,
+      "log_loss": 1.1508597135543823,
+      "correct": 705,
+      "shown": 773,
+      "shown_correct": 548
+    },
+    {
+      "C": 128,
+      "log_loss": 1.3732975721359253,
+      "correct": 686,
+      "shown": 903,
+      "shown_correct": 590
+    },
+    {
+      "C": 512,
+      "log_loss": 1.6693754196166992,
+      "correct": 677,
+      "shown": 975,
+      "shown_correct": 616
+    }
+  ],
+  "chosen_C": 8
+}

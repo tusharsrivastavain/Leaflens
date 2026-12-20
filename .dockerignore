@@ -12,6 +12,7 @@ tests/*
 tests/field_photos/*
 !tests/field_photos/02_*.jpg
 !tests/field_photos/03_*.jpg
+!tests/field_photos/06_*.jpg
 !tests/field_photos/11_*.jpg
 !tests/field_photos/16_*.jpg
 docs/

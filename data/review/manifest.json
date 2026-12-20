@@ -1,0 +1,3477 @@
+{
+  "source": "PlantDoc (Singh et al.), CC BY 4.0. Previews resized and re-encoded.",
+  "revision": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "model_sha256": "ddc0032e55f7b8d1d3502e8535b7f323bd0fbb030543949d4a50295d0350b035",
+  "runtime": "tensorflow",
+  "version": "2.21.0",
+  "pillow": "12.3.0",
+  "threshold": 0.6,
+  "screened": 86,
+  "cases": [
+    {
+      "code": "1188959AD47B",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7223948836326599
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.2285926192998886
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.04887355864048004
+        ],
+        [
+          "Corn_(maize)___healthy",
+          6.764612044207752e-05
+        ],
+        [
+          "Potato___Early_blight",
+          5.762774162576534e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          3.575624305085512e-06
+        ],
+        [
+          "Potato___Late_blight",
+          3.0839621558698127e-06
+        ],
+        [
+          "Tomato___Late_blight",
+          2.8629033295146655e-06
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          2.736549959081458e-06
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          9.343313536191999e-07
+        ],
+        [
+          "Potato___healthy",
+          3.67991475513918e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          1.1060294013987004e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          6.786363826449815e-08
+        ],
+        [
+          "Tomato___healthy",
+          7.453429873294226e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.508712266229395e-09
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.3160917628217703e-10
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.087349134343274e-11
+        ]
+      ],
+      "reference": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20Gray%20leaf%20spot/rsz0803Figure6.jpg",
+      "excluded": null
+    },
+    {
+      "code": "48B486E2BFE3",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.6339418292045593
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.3613312244415283
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0021389913745224476
+        ],
+        [
+          "Corn_(maize)___healthy",
+          0.001197007135488093
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0004413721617311239
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.00037779432022944093
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0002361155056860298
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.0002288409450557083
+        ],
+        [
+          "Tomato___healthy",
+          5.9052461438113824e-05
+        ],
+        [
+          "Tomato___Late_blight",
+          2.6979856556863524e-05
+        ],
+        [
+          "Tomato___Early_blight",
+          1.0242127245874144e-05
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          6.669308277196251e-06
+        ],
+        [
+          "Potato___Late_blight",
+          1.914197582664201e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          9.488435352977831e-07
+        ],
+        [
+          "Potato___healthy",
+          7.081720809765102e-07
+        ],
+        [
+          "Potato___Early_blight",
+          2.2888555406552769e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          4.32335589550803e-08
+        ]
+      ],
+      "reference": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20Gray%20leaf%20spot/show_picture.asp%3Fid%3Daaaaaaaaaaogcqq%26w2%3D420%26h2%3D378%26clip%3Dcenter%2C420%2C378%26meta%3D0.jpg",
+      "excluded": null
+    },
+    {
+      "code": "2FD8C7936885",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.8996140956878662
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.09554308652877808
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.00483237998560071
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          7.751559678581543e-06
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          1.6670118156980607e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.4714145158432075e-07
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.8471924906625645e-07
+        ],
+        [
+          "Potato___Early_blight",
+          1.791920851701434e-07
+        ],
+        [
+          "Potato___Late_blight",
+          1.1104198449629621e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          3.2103603331279373e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          2.414541100392853e-08
+        ],
+        [
+          "Potato___healthy",
+          1.823679873780293e-08
+        ],
+        [
+          "Tomato___Early_blight",
+          1.3144093813366453e-08
+        ],
+        [
+          "Tomato___healthy",
+          4.425629640536499e-09
+        ],
+        [
+          "Tomato___Late_blight",
+          2.608196991715772e-09
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.7820523662569485e-12
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.2341634875526197e-12
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/0796.20graylssymt.jpg",
+      "excluded": null
+    },
+    {
+      "code": "4B18D6F2248D",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7356986403465271
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.22086068987846375
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.043288566172122955
+        ],
+        [
+          "Corn_(maize)___healthy",
+          0.00012977415462955832
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          9.94718175206799e-06
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          5.809969024994643e-06
+        ],
+        [
+          "Potato___Late_blight",
+          2.9896948490204522e-06
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          2.1614825982396724e-06
+        ],
+        [
+          "Potato___Early_blight",
+          5.5236853313545e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          3.5388080732445815e-07
+        ],
+        [
+          "Tomato___healthy",
+          2.528136633372924e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          1.5054040147788328e-07
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          8.761788450328822e-08
+        ],
+        [
+          "Tomato___Early_blight",
+          3.821569904971511e-08
+        ],
+        [
+          "Potato___healthy",
+          2.1135400096738977e-09
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.3570351439784467e-13
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.145049783142724e-14
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/0c.jpg",
+      "excluded": null
+    },
+    {
+      "code": "556E3D365705",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.8401932716369629
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.08713027089834213
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.07250514626502991
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0001118453947128728
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          3.098296656389721e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.3222625057096593e-05
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          8.094893928500824e-06
+        ],
+        [
+          "Potato___Early_blight",
+          2.659576239238959e-06
+        ],
+        [
+          "Tomato___Early_blight",
+          1.4168438156048069e-06
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.2821986956623732e-06
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          9.020044444696396e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          4.920115088680177e-07
+        ],
+        [
+          "Tomato___healthy",
+          3.364448559750599e-07
+        ],
+        [
+          "Potato___Late_blight",
+          4.748918058794516e-08
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.8406669017044806e-08
+        ],
+        [
+          "Potato___healthy",
+          1.0453259591258757e-08
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          7.188029060856138e-10
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/1321189.jpg",
+      "excluded": null
+    },
+    {
+      "code": "4E2B4E9C8BC7",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.9156036972999573
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.05867023393511772
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.0256918054074049
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.270749220973812e-05
+        ],
+        [
+          "Potato___Early_blight",
+          5.326131145011459e-07
+        ],
+        [
+          "Potato___Late_blight",
+          3.738591374258249e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          3.2695862728360225e-07
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          2.049050067398639e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          1.2948930816492066e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          2.88555206395813e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.505460112127821e-08
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          6.67806965282125e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          4.6259316377472715e-09
+        ],
+        [
+          "Potato___healthy",
+          2.918016717146088e-09
+        ],
+        [
+          "Tomato___healthy",
+          1.8650778699225157e-09
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.1231666367361032e-13
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.5125790905705892e-14
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/160314_web.jpg",
+      "excluded": null
+    },
+    {
+      "code": "A9BC743FF4E9",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.8949697613716125
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.10431517660617828
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0007109535508789122
+        ],
+        [
+          "Potato___Late_blight",
+          1.5169582638918655e-06
+        ],
+        [
+          "Potato___Early_blight",
+          6.200911570886092e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.593355467681249e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          5.283025643620931e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          4.170358636201854e-07
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          2.678502255548665e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.285305160081407e-07
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          7.134965063215759e-09
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          2.629256368180677e-09
+        ],
+        [
+          "Potato___healthy",
+          1.9669689488299724e-10
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.330676541178022e-10
+        ],
+        [
+          "Tomato___healthy",
+          2.3355201453356678e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          6.659289005644942e-13
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          7.709304250752905e-14
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/Common%2520Diseases%2520Figure%25201.JPG.jpg",
+      "excluded": null
+    },
+    {
+      "code": "B72EEE9E28DC",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.976740300655365
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.02226150408387184
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0009968086378648877
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          9.56620397118968e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          2.4851624402799644e-07
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          1.3824177358401357e-07
+        ],
+        [
+          "Potato___Early_blight",
+          9.378358534206654e-09
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          6.281194231405607e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.6373279116143067e-09
+        ],
+        [
+          "Tomato___Late_blight",
+          1.3310706981073395e-09
+        ],
+        [
+          "Potato___Late_blight",
+          9.051749905175654e-10
+        ],
+        [
+          "Potato___healthy",
+          9.038051973497829e-10
+        ],
+        [
+          "Tomato___Early_blight",
+          2.2415892753091526e-10
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          8.503669296500149e-11
+        ],
+        [
+          "Tomato___healthy",
+          4.657981292344182e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          7.829108590812553e-14
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          5.125780175639996e-16
+        ]
+      ],
+      "reference": "Corn_(maize)___Northern_Leaf_Blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20leaf%20blight/corn-disease-update-fig-3-gray-leaf-spot.jpg",
+      "excluded": null
+    },
+    {
+      "code": "ED18B715A2EF",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9964810609817505
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.003385809250175953
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.00010326139454264194
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          2.5151672161882743e-05
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          3.868407020490849e-06
+        ],
+        [
+          "Tomato___Late_blight",
+          3.56333401896336e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          1.3041585589235183e-07
+        ],
+        [
+          "Potato___Late_blight",
+          1.0349440060508641e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          8.73767334041986e-08
+        ],
+        [
+          "Potato___Early_blight",
+          6.065259583465377e-08
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.8697406934982155e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          8.772246817834173e-10
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.6644340339897497e-10
+        ],
+        [
+          "Tomato___healthy",
+          3.435770418169781e-11
+        ],
+        [
+          "Potato___healthy",
+          1.4012249693884371e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          4.152786621525184e-12
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          6.687917194602832e-15
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/0796.40comrust.jpg",
+      "excluded": null
+    },
+    {
+      "code": "2FDD6F0C98A2",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9993664622306824
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.0003517994482535869
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.00015709814033471048
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          9.883556049317122e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          2.42644855461549e-05
+        ],
+        [
+          "Potato___Early_blight",
+          7.901257959019858e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          2.064847421934246e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          1.7356762782583246e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          1.0428183827571047e-07
+        ],
+        [
+          "Potato___Late_blight",
+          8.416249386300478e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.9929130345985868e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          9.09492481326879e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          3.051349395377656e-09
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.9152971148249662e-09
+        ],
+        [
+          "Tomato___healthy",
+          2.752869598943164e-10
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          8.021140002201221e-11
+        ],
+        [
+          "Potato___healthy",
+          7.305615834507506e-11
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/0796.47southrust.jpg",
+      "excluded": null
+    },
+    {
+      "code": "9C198CF4315E",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.984811544418335
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.012768981046974659
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.0024098216090351343
+        ],
+        [
+          "Tomato___Early_blight",
+          3.978073436883278e-06
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          3.945802745874971e-06
+        ],
+        [
+          "Potato___Early_blight",
+          1.6730666629882762e-06
+        ],
+        [
+          "Potato___Late_blight",
+          5.17537870337037e-08
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          4.621904281520983e-08
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          1.3928865172374572e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          6.921641926282973e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.1606625377756927e-09
+        ],
+        [
+          "Potato___healthy",
+          7.550459701910484e-10
+        ],
+        [
+          "Tomato___Late_blight",
+          6.766021076742845e-10
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.4817008731071724e-10
+        ],
+        [
+          "Corn_(maize)___healthy",
+          5.6488647093289046e-11
+        ],
+        [
+          "Tomato___healthy",
+          6.737077909435563e-12
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.4863151399750751e-13
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/12-19striprustJIM.jpg",
+      "excluded": null
+    },
+    {
+      "code": "CA82144CE938",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9691260457038879
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.030805956572294235
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          6.390197813743725e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          1.6701851563993841e-06
+        ],
+        [
+          "Potato___Early_blight",
+          1.4446420664171455e-06
+        ],
+        [
+          "Potato___Late_blight",
+          5.781498089163506e-07
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          3.1849484116719395e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          1.0223038060530598e-07
+        ],
+        [
+          "Tomato___Late_blight",
+          3.622147914938978e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.4485502575212195e-08
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          1.334716515088985e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.0901489710946066e-09
+        ],
+        [
+          "Tomato___healthy",
+          1.9352175417708395e-10
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          5.8667598556994e-11
+        ],
+        [
+          "Potato___healthy",
+          5.246296105876347e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.935820210727246e-13
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          4.330592823361887e-14
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/1355.50commonrust.jpg",
+      "excluded": null
+    },
+    {
+      "code": "E7CFFB2171A0",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9984394907951355
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.0005327226826921105
+        ],
+        [
+          "Potato___Early_blight",
+          0.0004933668533340096
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0004390965332277119
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          7.594654016429558e-05
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          1.4623611605202314e-05
+        ],
+        [
+          "Tomato___Early_blight",
+          4.5179040171206e-06
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          1.573351084971364e-07
+        ],
+        [
+          "Potato___Late_blight",
+          7.134261181818147e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          2.991901837390287e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          4.8699324572965e-09
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.2436650315427187e-09
+        ],
+        [
+          "Tomato___Late_blight",
+          2.679941546457343e-10
+        ],
+        [
+          "Tomato___healthy",
+          4.022039298834379e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.986038235592737e-11
+        ],
+        [
+          "Potato___healthy",
+          3.6346214232763074e-11
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.1427902894822761e-11
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/2256-body-1501555581-1.jpg",
+      "excluded": null
+    },
+    {
+      "code": "985445023D3E",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9999834299087524
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.5481184163945727e-05
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          9.456109637540067e-07
+        ],
+        [
+          "Potato___Early_blight",
+          6.11408310646766e-08
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          2.424747158613627e-08
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          1.6805023150823217e-08
+        ],
+        [
+          "Tomato___Early_blight",
+          1.1024305912599175e-08
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.229560340325179e-09
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          4.7374268952182774e-09
+        ],
+        [
+          "Tomato___Late_blight",
+          4.009558463025087e-09
+        ],
+        [
+          "Potato___Late_blight",
+          5.597402541468455e-10
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          9.83216763214556e-13
+        ],
+        [
+          "Corn_(maize)___healthy",
+          2.1203291943397429e-13
+        ],
+        [
+          "Potato___healthy",
+          2.6442725369361583e-14
+        ],
+        [
+          "Tomato___healthy",
+          1.647965279321338e-14
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.2816801961380245e-14
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.7445442605174042e-17
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/393.jpg",
+      "excluded": null
+    },
+    {
+      "code": "04767E6D9C28",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.9979231953620911
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.0013653181958943605
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.000703945872373879
+        ],
+        [
+          "Potato___Early_blight",
+          7.0872447395231575e-06
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          3.0380329008039553e-07
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          1.172030223983711e-07
+        ],
+        [
+          "Tomato___Early_blight",
+          1.9949260021689952e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.6726414031609238e-08
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          6.39992459028349e-09
+        ],
+        [
+          "Potato___Late_blight",
+          8.631375059131585e-10
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          4.0283731905788045e-10
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          3.2412816874938244e-10
+        ],
+        [
+          "Tomato___healthy",
+          3.0349933677342733e-10
+        ],
+        [
+          "Tomato___Late_blight",
+          2.0392697253068803e-10
+        ],
+        [
+          "Potato___healthy",
+          2.1738732342013734e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          7.944018164639244e-13
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.1287845307214485e-14
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/5496239405_d95bdb97d1_z.jpg",
+      "excluded": null
+    },
+    {
+      "code": "62538758E0C6",
+      "crop": "Corn_(maize)",
+      "scores": [
+        [
+          "Corn_(maize)___Common_rust_",
+          0.8827208876609802
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.11163908988237381
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.004352740943431854
+        ],
+        [
+          "Potato___Early_blight",
+          0.0010542400414124131
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0001665148593019694
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          3.996974555775523e-05
+        ],
+        [
+          "Tomato___Early_blight",
+          1.3403720913629513e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.2214612070238218e-05
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          4.02993634907034e-07
+        ],
+        [
+          "Tomato___healthy",
+          3.616478636558895e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          6.301956290144517e-08
+        ],
+        [
+          "Tomato___Late_blight",
+          2.4513026275485572e-08
+        ],
+        [
+          "Potato___healthy",
+          1.2479737243609179e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          7.2090093894416896e-09
+        ],
+        [
+          "Potato___Late_blight",
+          5.083348408874144e-09
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.9201540491241573e-11
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.5697021807370426e-11
+        ]
+      ],
+      "reference": "Corn_(maize)___Common_rust_",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Corn%20rust%20leaf/80104747.jpg",
+      "excluded": null
+    },
+    {
+      "code": "4AA6EF8505D9",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Early_blight",
+          0.9930480122566223
+        ],
+        [
+          "Potato___Late_blight",
+          0.005321499891579151
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0007943867240101099
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0004478237824514508
+        ],
+        [
+          "Tomato___Early_blight",
+          0.00016233348287642002
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0001598655217094347
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.107771357870661e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          1.385281120747095e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          8.870158012541651e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.7741824365202774e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          9.676659118440512e-08
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.1620316264782105e-08
+        ],
+        [
+          "Tomato___healthy",
+          3.2112805747885886e-09
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          9.63100377227022e-10
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.5855377000793e-10
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.791547284470731e-11
+        ],
+        [
+          "Potato___healthy",
+          6.541038977819769e-12
+        ]
+      ],
+      "reference": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg",
+      "excluded": "stock watermark"
+    },
+    {
+      "code": "6EB10F1BFF4A",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Early_blight",
+          0.7281219959259033
+        ],
+        [
+          "Potato___Late_blight",
+          0.193128764629364
+        ],
+        [
+          "Tomato___Late_blight",
+          0.05925595760345459
+        ],
+        [
+          "Tomato___Early_blight",
+          0.016071036458015442
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.003119923174381256
+        ],
+        [
+          "Tomato___healthy",
+          0.00012105480709578842
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.00011430750600993633
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          3.784336877288297e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.792101622617338e-05
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          8.490067671118595e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.401309503989978e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          6.930002172111926e-08
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          6.056307455537535e-08
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          4.51001511692084e-08
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.0315545629377993e-09
+        ],
+        [
+          "Corn_(maize)___healthy",
+          6.602577928838116e-10
+        ],
+        [
+          "Potato___healthy",
+          6.094936222389435e-10
+        ]
+      ],
+      "reference": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg",
+      "excluded": "stock watermark"
+    },
+    {
+      "code": "8B9F4312B758",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Early_blight",
+          0.6862220168113708
+        ],
+        [
+          "Potato___Late_blight",
+          0.29755088686943054
+        ],
+        [
+          "Tomato___Early_blight",
+          0.009396011009812355
+        ],
+        [
+          "Tomato___Late_blight",
+          0.004189387895166874
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0012758019147440791
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0008460890967398882
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.00031117210164666176
+        ],
+        [
+          "Tomato___healthy",
+          0.0001868168037617579
+        ],
+        [
+          "Potato___healthy",
+          5.82116581426817e-06
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          5.145398517925059e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          4.264155450073304e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.715231514433981e-06
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          2.042517508016317e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          5.602643682323105e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.5088288307651965e-07
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          5.904434274839332e-08
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          3.178157825800554e-08
+        ]
+      ],
+      "reference": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/earlyblightpotato.jpg",
+      "excluded": null
+    },
+    {
+      "code": "BA3F780E45F6",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Late_blight",
+          0.8321253061294556
+        ],
+        [
+          "Potato___Early_blight",
+          0.11643277853727341
+        ],
+        [
+          "Potato___healthy",
+          0.02743425965309143
+        ],
+        [
+          "Tomato___healthy",
+          0.009252989664673805
+        ],
+        [
+          "Tomato___Late_blight",
+          0.005553527735173702
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.003994585480540991
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0022296695969998837
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0012553116539493203
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0010460850317031145
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.00047817840822972357
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0001758495345711708
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          7.500483206968056e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          4.187088507023873e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          4.062671905558091e-06
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.788148549370817e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.8385422890787595e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.0843192512766109e-06
+        ]
+      ],
+      "reference": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg",
+      "excluded": "stock watermark"
+    },
+    {
+      "code": "82947630006E",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Early_blight",
+          0.9978941082954407
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0016400925815105438
+        ],
+        [
+          "Potato___Late_blight",
+          0.00027020846027880907
+        ],
+        [
+          "Tomato___Early_blight",
+          0.00013319273421075195
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          6.048868453945033e-05
+        ],
+        [
+          "Tomato___Late_blight",
+          1.6130221638377407e-06
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.221162134219412e-07
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.056715579598858e-08
+        ],
+        [
+          "Tomato___Target_Spot",
+          5.724031915121941e-09
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          4.270868103617431e-09
+        ],
+        [
+          "Tomato___healthy",
+          1.3819171362783322e-09
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          8.587394684234084e-10
+        ],
+        [
+          "Potato___healthy",
+          5.4884208289252e-10
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.172284908035337e-10
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          4.65498473101178e-11
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.7428513493511488e-11
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.2541595366399871e-13
+        ]
+      ],
+      "reference": "Potato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20early%20blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg",
+      "excluded": "stock watermark"
+    },
+    {
+      "code": "E6AC53A58F78",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Late_blight",
+          0.7018684148788452
+        ],
+        [
+          "Potato___Early_blight",
+          0.2404603660106659
+        ],
+        [
+          "Tomato___Late_blight",
+          0.04829547181725502
+        ],
+        [
+          "Tomato___healthy",
+          0.004021327011287212
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.0017150312196463346
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0013206556905061007
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0009994963183999062
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0005917232483625412
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0005125137977302074
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          9.549605601932853e-05
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          7.047039980534464e-05
+        ],
+        [
+          "Potato___healthy",
+          2.4724889954086393e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          8.607474228483625e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          8.006843927432783e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          6.168390882521635e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          8.174249046533077e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          7.050367685224046e-07
+        ]
+      ],
+      "reference": "Potato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20late%20blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg",
+      "excluded": null
+    },
+    {
+      "code": "30953A861B08",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Late_blight",
+          0.7278267741203308
+        ],
+        [
+          "Potato___Early_blight",
+          0.25609028339385986
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.009006517007946968
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.002600661013275385
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0021542501635849476
+        ],
+        [
+          "Tomato___Late_blight",
+          0.000948445638641715
+        ],
+        [
+          "Tomato___healthy",
+          0.0005621779127977788
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.00037945163785479963
+        ],
+        [
+          "Tomato___Early_blight",
+          0.00022734056983608752
+        ],
+        [
+          "Potato___healthy",
+          0.00010692523937905207
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          3.3022937714122236e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          2.6277681172359735e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.454287459840998e-05
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          9.22393701330293e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.0505726752162445e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.8584235021990025e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.9233047510169854e-07
+        ]
+      ],
+      "reference": "Potato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20late%20blight/LateBlight04.jpg",
+      "excluded": null
+    },
+    {
+      "code": "46948F7C0A02",
+      "crop": "Potato",
+      "scores": [
+        [
+          "Potato___Late_blight",
+          0.7223763465881348
+        ],
+        [
+          "Potato___Early_blight",
+          0.21530266106128693
+        ],
+        [
+          "Tomato___Late_blight",
+          0.04674001410603523
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.007030291948467493
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.003345800330862403
+        ],
+        [
+          "Tomato___healthy",
+          0.002135379007086158
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0013910291017964482
+        ],
+        [
+          "Potato___healthy",
+          0.0005465224967338145
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.00046786043094471097
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          0.0004025353991892189
+        ],
+        [
+          "Tomato___Target_Spot",
+          0.00019232454360462725
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.201867027906701e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.6815120034152642e-05
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.5145484212553129e-05
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          1.2907398740935605e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          2.08970891435456e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          2.303005857129392e-07
+        ]
+      ],
+      "reference": "Potato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Potato%20leaf%20late%20blight/potato-late-blight.jpg",
+      "excluded": null
+    },
+    {
+      "code": "8D7B77245197",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___healthy",
+          0.8846920728683472
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.041449107229709625
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.022318031638860703
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.018549399450421333
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.009412174113094807
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.008033822290599346
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.006639732047915459
+        ],
+        [
+          "Potato___Late_blight",
+          0.00500491913408041
+        ],
+        [
+          "Tomato___Early_blight",
+          0.002142564160749316
+        ],
+        [
+          "Potato___Early_blight",
+          0.0007244389853440225
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0003991185803897679
+        ],
+        [
+          "Tomato___Late_blight",
+          0.00034435061388649046
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.00026785896625369787
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.3168923032935709e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          6.206106263562106e-06
+        ],
+        [
+          "Potato___healthy",
+          2.873432777050766e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.2450296082988643e-07
+        ]
+      ],
+      "reference": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Early%20blight%20leaf/bugs-and-blight-061.jpg",
+      "excluded": null
+    },
+    {
+      "code": "04C6931BDE69",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Early_blight",
+          0.7395128011703491
+        ],
+        [
+          "Potato___Early_blight",
+          0.2538726031780243
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0021535514388233423
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0018507506465539336
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.001638292334973812
+        ],
+        [
+          "Potato___Late_blight",
+          0.000613656360656023
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.00029353753780014813
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          5.970582424197346e-05
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          3.335192104714224e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          1.3593783023679862e-06
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.7294988197136263e-07
+        ],
+        [
+          "Tomato___healthy",
+          1.1834291058221424e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          7.504754506726385e-08
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          2.6236854466787918e-08
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.3919547292573498e-08
+        ],
+        [
+          "Potato___healthy",
+          6.205322922170353e-10
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.3726281356273304e-11
+        ]
+      ],
+      "reference": "Tomato___Early_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Early%20blight%20leaf/early_blight1-150x150.jpg",
+      "excluded": null
+    },
+    {
+      "code": "D095578EB13C",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.7879090905189514
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.19514919817447662
+        ],
+        [
+          "Potato___Early_blight",
+          0.01452615112066269
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0023821957875043154
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.0106396075570956e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          7.475678557966603e-06
+        ],
+        [
+          "Tomato___healthy",
+          7.1662416303297505e-06
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.5451988676650217e-06
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          2.5435490442760056e-06
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.525378024780366e-06
+        ],
+        [
+          "Tomato___Late_blight",
+          9.426924520994362e-07
+        ],
+        [
+          "Potato___Late_blight",
+          5.194288519305701e-07
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          3.246920812216558e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          8.515610261383699e-08
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          5.9559656762075974e-08
+        ],
+        [
+          "Potato___healthy",
+          1.905962321302468e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.1136455091431685e-09
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/2STEM.jpg",
+      "excluded": null
+    },
+    {
+      "code": "1C4336811CFC",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.9835325479507446
+        ],
+        [
+          "Potato___Early_blight",
+          0.016050046309828758
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.00034470754326321185
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          3.33318421326112e-05
+        ],
+        [
+          "Potato___Late_blight",
+          1.675205749052111e-05
+        ],
+        [
+          "Tomato___Early_blight",
+          1.2511570275819395e-05
+        ],
+        [
+          "Tomato___Late_blight",
+          5.4257707233773544e-06
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.9136259652441368e-06
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.3860959597877809e-06
+        ],
+        [
+          "Tomato___healthy",
+          9.938008815879584e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.37861706611875e-07
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          3.4414004090876915e-08
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.7899627497163237e-08
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          2.668530285632187e-08
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          3.4308864638177283e-09
+        ],
+        [
+          "Corn_(maize)___healthy",
+          8.648995408755411e-11
+        ],
+        [
+          "Potato___healthy",
+          8.027623704665032e-11
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/2septoria-tomato.jpg",
+      "excluded": null
+    },
+    {
+      "code": "44650E3292C5",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.6064541339874268
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.29560035467147827
+        ],
+        [
+          "Tomato___Early_blight",
+          0.05260612443089485
+        ],
+        [
+          "Potato___Early_blight",
+          0.03236927092075348
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.008557994849979877
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.002823545830324292
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.0007284954772330821
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0003975450526922941
+        ],
+        [
+          "Potato___Late_blight",
+          0.0003230306028854102
+        ],
+        [
+          "Tomato___healthy",
+          8.306217932840809e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.6255864213453606e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.2120368157629855e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          4.39544328401098e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.647002813522704e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          8.958553010529613e-09
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          4.480821047536665e-09
+        ],
+        [
+          "Potato___healthy",
+          4.2006154110652005e-09
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/55830b60a7cf2.image.jpg",
+      "excluded": null
+    },
+    {
+      "code": "831A00F0BB98",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.8085940480232239
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.14694127440452576
+        ],
+        [
+          "Tomato___healthy",
+          0.03873058408498764
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0034120643977075815
+        ],
+        [
+          "Potato___Early_blight",
+          0.0009884926257655025
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0005103682051412761
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0003050877130590379
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.000214038256672211
+        ],
+        [
+          "Potato___Late_blight",
+          0.00016760878497734666
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          9.359025716548786e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.3737435185466893e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          9.829088412516285e-06
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          6.789489816583227e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          1.7909028429130558e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.741748457741778e-07
+        ],
+        [
+          "Potato___healthy",
+          2.0561225255733007e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.276250713999616e-07
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/6134794031202304.jpeg.jpg",
+      "excluded": null
+    },
+    {
+      "code": "EF6BEC6F15A4",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Bacterial_spot",
+          0.6656253337860107
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.1820382922887802
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.061678312718868256
+        ],
+        [
+          "Potato___Early_blight",
+          0.038126084953546524
+        ],
+        [
+          "Tomato___Late_blight",
+          0.03126556798815727
+        ],
+        [
+          "Tomato___Early_blight",
+          0.01040546502918005
+        ],
+        [
+          "Potato___Late_blight",
+          0.007434993516653776
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.002861999673768878
+        ],
+        [
+          "Tomato___healthy",
+          0.0003339991089887917
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.00010528453276492655
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          7.037258910713717e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          4.380009704618715e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          9.723571565700695e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          5.362570050237991e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.6098240962492127e-07
+        ],
+        [
+          "Potato___healthy",
+          7.566047344198523e-08
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          7.85581111273359e-09
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/RARZ4.jpg",
+      "excluded": null
+    },
+    {
+      "code": "D9563E6A1EBB",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.9441691637039185
+        ],
+        [
+          "Potato___Early_blight",
+          0.025975411757826805
+        ],
+        [
+          "Tomato___Early_blight",
+          0.01658995822072029
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.013255414552986622
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          5.185917416383745e-06
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          3.6270507735025603e-06
+        ],
+        [
+          "Tomato___Late_blight",
+          5.973256520519499e-07
+        ],
+        [
+          "Potato___Late_blight",
+          3.094773433076625e-07
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          1.289045457042448e-07
+        ],
+        [
+          "Tomato___Target_Spot",
+          4.3460030241249115e-08
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          2.4196159742473355e-08
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          6.3614873369033376e-09
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          5.7027702560219495e-09
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.055498660169519e-09
+        ],
+        [
+          "Tomato___healthy",
+          9.002996126383778e-10
+        ],
+        [
+          "Potato___healthy",
+          6.416051578916893e-10
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.5950917886878302e-12
+        ]
+      ],
+      "reference": "Tomato___Septoria_leaf_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20Septoria%20leaf%20spot/sept4disease-019.jpg",
+      "excluded": null
+    },
+    {
+      "code": "29F0A949FE61",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.6416271328926086
+        ],
+        [
+          "Tomato___Late_blight",
+          0.21779988706111908
+        ],
+        [
+          "Tomato___Early_blight",
+          0.040638405829668045
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.03614702820777893
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.021027706563472748
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.02026730589568615
+        ],
+        [
+          "Potato___Early_blight",
+          0.010684859938919544
+        ],
+        [
+          "Potato___Late_blight",
+          0.0036219432950019836
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.002443579724058509
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0022500224877148867
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0020869155414402485
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.00103654433041811
+        ],
+        [
+          "Tomato___healthy",
+          0.00031332840444520116
+        ],
+        [
+          "Corn_(maize)___healthy",
+          4.7409612307092175e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.98079828300979e-06
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.8237430999288335e-06
+        ],
+        [
+          "Potato___healthy",
+          6.535787377970337e-08
+        ]
+      ],
+      "reference": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20bacterial%20spot/%252320%2BBacterial%2BSpot%2Band%2BSpeck.jpg",
+      "excluded": "slide with diagnosis"
+    },
+    {
+      "code": "F88A528177A5",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Late_blight",
+          0.6592612862586975
+        ],
+        [
+          "Potato___Early_blight",
+          0.1148979514837265
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.06664283573627472
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.06448179483413696
+        ],
+        [
+          "Tomato___healthy",
+          0.020682426169514656
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.019222980365157127
+        ],
+        [
+          "Potato___Late_blight",
+          0.016231244429945946
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.011619229800999165
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.011326007544994354
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.005327438935637474
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.00442624744027853
+        ],
+        [
+          "Tomato___Early_blight",
+          0.003960165195167065
+        ],
+        [
+          "Corn_(maize)___healthy",
+          0.0012188130058348179
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0005018323427066207
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          0.00015529687516391277
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.716745777637698e-05
+        ],
+        [
+          "Potato___healthy",
+          7.380246188404271e-06
+        ]
+      ],
+      "reference": "Tomato___Bacterial_spot",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20bacterial%20spot/Tom_Bact3.jpg",
+      "excluded": null
+    },
+    {
+      "code": "23089C88E331",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Late_blight",
+          0.716606616973877
+        ],
+        [
+          "Potato___Early_blight",
+          0.15731394290924072
+        ],
+        [
+          "Tomato___Early_blight",
+          0.03454303741455078
+        ],
+        [
+          "Tomato___healthy",
+          0.02605094388127327
+        ],
+        [
+          "Potato___Late_blight",
+          0.024092834442853928
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.013709750026464462
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.01131662167608738
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.008134769275784492
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.006344992201775312
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0014671027893200517
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.00031842419411987066
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          6.12574367551133e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.9329387214384042e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          1.5904988686088473e-05
+        ],
+        [
+          "Potato___healthy",
+          3.1181414215097902e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          7.820775067557406e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          5.837074468217907e-07
+        ]
+      ],
+      "reference": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20late%20blight/IMG_5808.jpg",
+      "excluded": null
+    },
+    {
+      "code": "EC29EC4E82F9",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Late_blight",
+          0.7657042145729065
+        ],
+        [
+          "Potato___Late_blight",
+          0.2154405266046524
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.005595363676548004
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.005520674865692854
+        ],
+        [
+          "Potato___Early_blight",
+          0.003923850134015083
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0020194551907479763
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          0.0008240836905315518
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.000311846291879192
+        ],
+        [
+          "Tomato___Target_Spot",
+          0.00027382688131183386
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.00024868082255125046
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          8.259952301159501e-05
+        ],
+        [
+          "Tomato___healthy",
+          3.780207043746486e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          9.803824468690436e-06
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          5.512496500159614e-06
+        ],
+        [
+          "Potato___healthy",
+          1.2580060229083756e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          3.915968989076646e-07
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.1045781178609104e-07
+        ]
+      ],
+      "reference": "Tomato___Late_blight",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20late%20blight/late_blight_tomato_leaf_spore1x1200.jpg",
+      "excluded": null
+    },
+    {
+      "code": "564B4362F817",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Leaf_Mold",
+          0.843793511390686
+        ],
+        [
+          "Tomato___healthy",
+          0.060998450964689255
+        ],
+        [
+          "Tomato___Late_blight",
+          0.05641353130340576
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.024750879034399986
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0048268078826367855
+        ],
+        [
+          "Potato___Late_blight",
+          0.004427577368915081
+        ],
+        [
+          "Potato___Early_blight",
+          0.003632110310718417
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0003798950056079775
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.00033638669992797077
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          0.00020416871120687574
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.00013170197780709714
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          6.331242911983281e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.7289006791543216e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.183913536806358e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          1.1503305358928628e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.0314549854228972e-06
+        ],
+        [
+          "Potato___healthy",
+          2.814476829371415e-08
+        ]
+      ],
+      "reference": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20mosaic%20virus/D%2529AlfMov.jpg",
+      "excluded": null
+    },
+    {
+      "code": "80891E5F6440",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Late_blight",
+          0.9303991198539734
+        ],
+        [
+          "Tomato___healthy",
+          0.04489893466234207
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.009052724577486515
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.006708888337016106
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0035537434741854668
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0028049973770976067
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0013836020370945334
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.0005486687878146768
+        ],
+        [
+          "Potato___Early_blight",
+          0.0003186226240359247
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.00020994777150917798
+        ],
+        [
+          "Potato___Late_blight",
+          7.193592318799347e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.2934569642529823e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.4372441910381895e-05
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.1124850971100386e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.515855245770581e-07
+        ],
+        [
+          "Potato___healthy",
+          1.287514237446885e-07
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          6.445978328883939e-08
+        ]
+      ],
+      "reference": "Tomato___Tomato_mosaic_virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20mosaic%20virus/tmv-tomato-9.jpg",
+      "excluded": null
+    },
+    {
+      "code": "8FBD1E06F202",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.6032574772834778
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.19489367306232452
+        ],
+        [
+          "Tomato___healthy",
+          0.06269209086894989
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0497930534183979
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.044158682227134705
+        ],
+        [
+          "Tomato___Late_blight",
+          0.017359765246510506
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.012373729608952999
+        ],
+        [
+          "Potato___Early_blight",
+          0.007444022689014673
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0063689411617815495
+        ],
+        [
+          "Potato___Late_blight",
+          0.00151035375893116
+        ],
+        [
+          "Corn_(maize)___healthy",
+          9.24189153010957e-05
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.7108710128231905e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.9015402358490974e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          5.890685770282289e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.7502496777742635e-06
+        ],
+        [
+          "Potato___healthy",
+          6.914704044902464e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          4.054077749060525e-07
+        ]
+      ],
+      "reference": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20yellow%20virus/8226402877_9abf151b5b_b.jpg",
+      "excluded": null
+    },
+    {
+      "code": "060B79EED151",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.7051355838775635
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.24729575216770172
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.01656920276582241
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.013903981074690819
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.013470898382365704
+        ],
+        [
+          "Tomato___healthy",
+          0.0010857650777325034
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0009844006272032857
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0006557793822139502
+        ],
+        [
+          "Potato___Late_blight",
+          0.0006531673134304583
+        ],
+        [
+          "Potato___Early_blight",
+          0.00020122487330809236
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.7496223992784508e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          9.067732207768131e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          5.221646460995544e-06
+        ],
+        [
+          "Potato___healthy",
+          2.0410116121638566e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.748114411588176e-07
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          7.008530644725397e-08
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.3882648747530766e-08
+        ]
+      ],
+      "reference": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20yellow%20virus/fwa2013313115151.jpg",
+      "excluded": null
+    },
+    {
+      "code": "3056B88FC143",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.8361513614654541
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.08320864289999008
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.03391595557332039
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.025623908266425133
+        ],
+        [
+          "Tomato___Early_blight",
+          0.007226327899843454
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0065615312196314335
+        ],
+        [
+          "Tomato___Late_blight",
+          0.003113965503871441
+        ],
+        [
+          "Potato___Early_blight",
+          0.001818276708945632
+        ],
+        [
+          "Tomato___healthy",
+          0.001187655027024448
+        ],
+        [
+          "Potato___Late_blight",
+          0.0005675970460288227
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.0003182028012815863
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.00020571408094838262
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          9.837144170887768e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          1.2893566463390016e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          7.182937906691222e-07
+        ],
+        [
+          "Potato___healthy",
+          4.290690753805393e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          2.1757209367478936e-09
+        ]
+      ],
+      "reference": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf%20yellow%20virus/glyphosate.jpg",
+      "excluded": null
+    },
+    {
+      "code": "78988A4DE563",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___healthy",
+          0.9938805103302002
+        ],
+        [
+          "Potato___Late_blight",
+          0.002182373311370611
+        ],
+        [
+          "Potato___Early_blight",
+          0.0012647007824853063
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.0011180802248418331
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.000475159875350073
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.00044657342368736863
+        ],
+        [
+          "Tomato___Late_blight",
+          0.0003894560504704714
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          8.900458487914875e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          5.910815525567159e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          3.279426891822368e-05
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.101776383118704e-05
+        ],
+        [
+          "Tomato___Early_blight",
+          3.024441684829071e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          5.588737508332997e-07
+        ],
+        [
+          "Potato___healthy",
+          1.893656218499018e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.435470835531305e-07
+        ],
+        [
+          "Corn_(maize)___healthy",
+          1.1497212426547776e-07
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          8.541610974077685e-09
+        ]
+      ],
+      "reference": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf/DSCN1015.JPG.jpg",
+      "excluded": null
+    },
+    {
+      "code": "01D33218FAF8",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___healthy",
+          0.9068225026130676
+        ],
+        [
+          "Potato___Early_blight",
+          0.05303576588630676
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.016802145168185234
+        ],
+        [
+          "Potato___Late_blight",
+          0.010551949962973595
+        ],
+        [
+          "Tomato___Late_blight",
+          0.008566131815314293
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.0015256559709087014
+        ],
+        [
+          "Tomato___Early_blight",
+          0.0009728014119900763
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0008631053497083485
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0007072004955261946
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          6.649776332778856e-05
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          5.740459164371714e-05
+        ],
+        [
+          "Potato___healthy",
+          1.3302712432050612e-05
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.064748994394904e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          3.932442723453278e-06
+        ],
+        [
+          "Corn_(maize)___healthy",
+          7.757631124150066e-07
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          1.400890710101521e-07
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          5.375155609499416e-08
+        ]
+      ],
+      "reference": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf/Tomato_leaf.jpg",
+      "excluded": null
+    },
+    {
+      "code": "F5E5ADFD7D9D",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___healthy",
+          0.9106021523475647
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.07251227647066116
+        ],
+        [
+          "Tomato___Leaf_Mold",
+          0.015788475051522255
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.0005685529322363436
+        ],
+        [
+          "Tomato___Early_blight",
+          0.00022935056767892092
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.00010239658149657771
+        ],
+        [
+          "Tomato___Late_blight",
+          7.953751628519967e-05
+        ],
+        [
+          "Potato___Early_blight",
+          6.878837302792817e-05
+        ],
+        [
+          "Potato___Late_blight",
+          1.8882794392993674e-05
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          1.7410629880032502e-05
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          8.84206201590132e-06
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.1415714854811085e-06
+        ],
+        [
+          "Potato___healthy",
+          1.2977947108083754e-06
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          2.1652146742212608e-08
+        ],
+        [
+          "Corn_(maize)___healthy",
+          5.203458108837822e-09
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          2.0145243251334932e-09
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          1.4790496605243675e-10
+        ]
+      ],
+      "reference": "Tomato___healthy",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg",
+      "excluded": "stock watermark"
+    },
+    {
+      "code": "FCC543841ED4",
+      "crop": "Tomato",
+      "scores": [
+        [
+          "Tomato___Leaf_Mold",
+          0.742935836315155
+        ],
+        [
+          "Potato___Early_blight",
+          0.18167075514793396
+        ],
+        [
+          "Potato___Late_blight",
+          0.024784259498119354
+        ],
+        [
+          "Tomato___Early_blight",
+          0.022664766758680344
+        ],
+        [
+          "Tomato___Late_blight",
+          0.013958241790533066
+        ],
+        [
+          "Tomato___healthy",
+          0.005404771771281958
+        ],
+        [
+          "Tomato___Bacterial_spot",
+          0.0032894837204366922
+        ],
+        [
+          "Tomato___Tomato_mosaic_virus",
+          0.002356983022764325
+        ],
+        [
+          "Corn_(maize)___Common_rust_",
+          0.0020203341264277697
+        ],
+        [
+          "Tomato___Septoria_leaf_spot",
+          0.000774813408497721
+        ],
+        [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          3.9575159462401643e-05
+        ],
+        [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          3.560662662493996e-05
+        ],
+        [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          2.9418293706839904e-05
+        ],
+        [
+          "Tomato___Target_Spot",
+          2.786274671962019e-05
+        ],
+        [
+          "Corn_(maize)___healthy",
+          6.449632564908825e-06
+        ],
+        [
+          "Potato___healthy",
+          5.111598966323072e-07
+        ],
+        [
+          "Tomato___Spider_mites Two-spotted_spider_mite",
+          3.387309845948039e-07
+        ]
+      ],
+      "reference": "Tomato___Leaf_Mold",
+      "source": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/5467f6012d78d1c446145d5f582da6096f852ae8/test/Tomato%20mold%20leaf/dscn6689.jpg",
+      "excluded": null
+    }
+  ]
+}

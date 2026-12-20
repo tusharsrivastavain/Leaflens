@@ -1,0 +1,2791 @@
+{
+  "encoder_sha256": "7cfc69bd1874d20b9dbecdab057f21aeac7b90c2f560bd0fb66af86c78024f62",
+  "threshold": 0.6,
+  "head_sha256": "3609ce51ae06ad76692cb1c2d12bbf07e6cca3747922537c6fef8c83c8a9c547",
+  "mobile_sha256": "ddc0032e55f7b8d1d3502e8535b7f323bd0fbb030543949d4a50295d0350b035",
+  "assumption": "Correct crop supplied. The two sets have been used during development.",
+  "additional": {
+    "policies": {
+      "mobile": {
+        "shown": 45,
+        "correct": 32,
+        "wrong": 13,
+        "withheld": 41,
+        "accuracy_when_shown": 0.7111111111111111
+      },
+      "field_only": {
+        "shown": 35,
+        "correct": 30,
+        "wrong": 5,
+        "withheld": 51,
+        "accuracy_when_shown": 0.8571428571428571
+      },
+      "averaged": {
+        "shown": 36,
+        "correct": 29,
+        "wrong": 7,
+        "withheld": 50,
+        "accuracy_when_shown": 0.8055555555555556
+      },
+      "agreement": {
+        "shown": 33,
+        "correct": 29,
+        "wrong": 4,
+        "withheld": 53,
+        "accuracy_when_shown": 0.8787878787878788
+      }
+    },
+    "photos": [
+      {
+        "photo": "175f85fc1bbc599095b47869c3b6d877c3f9c058.jpg",
+        "truth": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "mobile": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": "Corn_(maize)___Northern_Leaf_Blight",
+        "agreement": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_support": 0.6029512882232666,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7223948836326599
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.6029512882232666
+        ],
+        "issue": null
+      },
+      {
+        "photo": "beed2f71bfe960297330529caa5e0768265fe3c4.jpg",
+        "truth": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "mobile": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.3025704026222229,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.6339418292045593
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.5644773840904236
+        ],
+        "issue": null
+      },
+      {
+        "photo": "69a808643a24eaf7ae262654711ae451bb2b612b.jpg",
+        "truth": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.3052012324333191,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.5871063470840454
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.37158483266830444
+        ],
+        "issue": null
+      },
+      {
+        "photo": "68c3e2a968238c44c181bc5553e9d6ec7d9613e3.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "field_only": null,
+        "averaged": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "agreement": null,
+        "field_support": 0.47237905859947205,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.8996140956878662
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.4982985556125641
+        ],
+        "issue": null
+      },
+      {
+        "photo": "e91785b05d3cee111dae36de509ec793807b81e2.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.45142847299575806,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.5916133522987366
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.4861345887184143
+        ],
+        "issue": null
+      },
+      {
+        "photo": "72745a55474b3535c7d6d3aa31dfaedf53405549.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": "Corn_(maize)___Northern_Leaf_Blight",
+        "agreement": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_support": 0.7662917375564575,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7356986403465271
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7662917375564575
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9c4f5aacd69f72f7bd6d6e0b8bdb672ca8ff2f31.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "field_only": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "averaged": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "agreement": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "field_support": 0.722828209400177,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.8401932716369629
+        ],
+        "field_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.722828209400177
+        ],
+        "issue": null
+      },
+      {
+        "photo": "865d290bcbbcd93426cd1405ffccdbed6931b32a.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": "Corn_(maize)___Northern_Leaf_Blight",
+        "agreement": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_support": 0.6605154275894165,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.9156036972999573
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.6605154275894165
+        ],
+        "issue": null
+      },
+      {
+        "photo": "14d7c46e5f1fb3b3f8ae4cc539d6b24c50343e2f.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.1323041468858719,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.5727077722549438
+        ],
+        "field_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.4518868029117584
+        ],
+        "issue": null
+      },
+      {
+        "photo": "77492c7fb6d6c03fe13816ef02452faf494f8ea1.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": "Corn_(maize)___Northern_Leaf_Blight",
+        "agreement": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_support": 0.9638071060180664,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.8949697613716125
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.9638071060180664
+        ],
+        "issue": null
+      },
+      {
+        "photo": "45a9ada24a3370bfdc817ee74a5b668b159ade46.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.37804490327835083,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.5440613031387329
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.48409503698349
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9cc1a87bac87b5fd210dce76b4b630a7b395ae7b.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "agreement": null,
+        "field_support": 0.36724695563316345,
+        "mobile_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.976740300655365
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.6214781999588013
+        ],
+        "issue": null
+      },
+      {
+        "photo": "5238a99b6d9ba335d5164544eccb2da282017ffd.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.8529939651489258,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9964810609817505
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.8529939651489258
+        ],
+        "issue": null
+      },
+      {
+        "photo": "66cd7192ad1b5a81feac5035b33184dd9236bcf9.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.9310004115104675,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9993664622306824
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9310004115104675
+        ],
+        "issue": null
+      },
+      {
+        "photo": "5372a5aba6e4605cbf615e59b59526d7161eaa6b.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.14708437025547028,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.5982247591018677
+        ],
+        "field_top": [
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          0.43126171827316284
+        ],
+        "issue": null
+      },
+      {
+        "photo": "73486b4138707876b60e30bb5ce671b9390577a5.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.894385814666748,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.984811544418335
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.894385814666748
+        ],
+        "issue": null
+      },
+      {
+        "photo": "b5224c3952e31752a76233b951ba133b5825355b.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.8619330525398254,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9691260457038879
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.8619330525398254
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f9aa9ca2537ff473a3d7f0f36eccd0e89b9bbce1.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.9800115823745728,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9984394907951355
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9800115823745728
+        ],
+        "issue": null
+      },
+      {
+        "photo": "bab41fb22e4c9b1c40eededbb8b71eda02343620.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.9836054444313049,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9999834299087524
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9836054444313049
+        ],
+        "issue": null
+      },
+      {
+        "photo": "944d05753c7ca6389d72839bc34e27335d4632bc.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.880185067653656,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9979231953620911
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.880185067653656
+        ],
+        "issue": null
+      },
+      {
+        "photo": "66c8b8ac6a1947e2ff49b1350210c4e8790e49ba.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": null,
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.5616130232810974,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.8827208876609802
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.5616130232810974
+        ],
+        "issue": null
+      },
+      {
+        "photo": "543deb73b05c0df7e03ea1777cf507a02cd21701.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Early_blight",
+        "field_only": "Potato___Early_blight",
+        "averaged": "Potato___Early_blight",
+        "agreement": "Potato___Early_blight",
+        "field_support": 0.7719180583953857,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.9930480122566223
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.7719180583953857
+        ],
+        "issue": null
+      },
+      {
+        "photo": "fb4b3f6fd1c3a5fe159897590f9021b679378992.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Early_blight",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.2964404225349426,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.7281219959259033
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.2964404225349426
+        ],
+        "issue": null
+      },
+      {
+        "photo": "3c4132ba5757e1b7bb04be090217c79ba9d9d2cc.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Early_blight",
+        "field_only": null,
+        "averaged": "Potato___Early_blight",
+        "agreement": "Potato___Early_blight",
+        "field_support": 0.5634015798568726,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.6862220168113708
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.5634015798568726
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f6b938831e52e6f7f0ad838db8b097f4bee2b644.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": null,
+        "averaged": "Potato___Late_blight",
+        "agreement": null,
+        "field_support": 0.40137481689453125,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.8321253061294556
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.4497905373573303
+        ],
+        "issue": null
+      },
+      {
+        "photo": "736094e82dd0c756662f90dc7b30d56c3fc3fbd1.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Early_blight",
+        "field_only": "Potato___Early_blight",
+        "averaged": "Potato___Early_blight",
+        "agreement": "Potato___Early_blight",
+        "field_support": 0.8032156825065613,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.9978941082954407
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.8032156825065613
+        ],
+        "issue": null
+      },
+      {
+        "photo": "227c4fc50fdcb087bbac1c444041922d6c1ae050.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.08521124720573425,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.7086907029151917
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.5354669690132141
+        ],
+        "issue": null
+      },
+      {
+        "photo": "8389c30f3b297f5a6b9fa6799f0cecda004e44a5.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.06623025983572006,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.64016193151474
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.35168471932411194
+        ],
+        "issue": null
+      },
+      {
+        "photo": "7c487ba54988921b6996268845969b508546d793.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": "Potato___Late_blight",
+        "averaged": "Potato___Late_blight",
+        "agreement": "Potato___Late_blight",
+        "field_support": 0.8207962512969971,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.7018684148788452
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.8207962512969971
+        ],
+        "issue": null
+      },
+      {
+        "photo": "0b04b15c388f52a1d7bcb6e70ea9359b72d56bf6.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": "Potato___Late_blight",
+        "averaged": "Potato___Late_blight",
+        "agreement": "Potato___Late_blight",
+        "field_support": 0.7059617042541504,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.7278267741203308
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.7059617042541504
+        ],
+        "issue": null
+      },
+      {
+        "photo": "e8674b0ad103f48a956b3076af99a7b21f083d51.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": "Potato___Late_blight",
+        "averaged": "Potato___Late_blight",
+        "agreement": "Potato___Late_blight",
+        "field_support": 0.6616300344467163,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.7223763465881348
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.6616300344467163
+        ],
+        "issue": null
+      },
+      {
+        "photo": "bb05e5238a47c9a09ee171fd16ef17b862f079ee.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.06111773103475571,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.3133987486362457
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.44468846917152405
+        ],
+        "issue": null
+      },
+      {
+        "photo": "a9f42c425793526f690b60cfc0af58c0330090e0.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.06889752298593521,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.37246009707450867
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.5825388431549072
+        ],
+        "issue": null
+      },
+      {
+        "photo": "6e40776e2e474e22ef6b86a3c6afee6b5ed38711.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": "Tomato___healthy",
+        "field_only": "Tomato___Early_blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.09118083119392395,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.8846920728683472
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.7051683664321899
+        ],
+        "issue": null
+      },
+      {
+        "photo": "a1014b817b176fcc7ae90cf5981ca3f65da76659.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": "Tomato___Early_blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.03609244525432587,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.22741810977458954
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.6714231967926025
+        ],
+        "issue": null
+      },
+      {
+        "photo": "002549d1bcf81f34d9c28617ac4968d7c25d23ad.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": "Tomato___Early_blight",
+        "field_only": null,
+        "averaged": "Tomato___Early_blight",
+        "agreement": "Tomato___Early_blight",
+        "field_support": 0.4771544933319092,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.7395128011703491
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.4771544933319092
+        ],
+        "issue": null
+      },
+      {
+        "photo": "67bdf47c405d8f02e47a2de1216b845cee4110d7.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.015118441544473171,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.617260217666626
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.5562405586242676
+        ],
+        "issue": null
+      },
+      {
+        "photo": "cd683f6ade6e2e39562c6e569c3c94dafc7be20e.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.4455012083053589,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.3160727918148041
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.4455012083053589
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9b2e897c15edd6b46e771cb5ce36f8aa1f275f12.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.6035434603691101,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.7879090905189514
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6035434603691101
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f895ada2103d7c46d1bd71ebe81c1a7b41759d9f.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.8956085443496704,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.9835325479507446
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.8956085443496704
+        ],
+        "issue": null
+      },
+      {
+        "photo": "ce31e14fd5d5ec4b15803c5b39789e67d5ca252a.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.6657384634017944,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6064541339874268
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6657384634017944
+        ],
+        "issue": null
+      },
+      {
+        "photo": "e98245bbb0becbb6a0ac34dc58478a1acccf985b.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": null,
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.5885297060012817,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.8085940480232239
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.5885297060012817
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9d6ed52067cad095092d08d28d380c047583a524.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": null,
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0016504123341292143,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.4808964133262634
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6281688809394836
+        ],
+        "issue": null
+      },
+      {
+        "photo": "5b3246319b4b4728649d2445f202b9da52e3fd41.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.42429640889167786,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.5356355905532837
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.42429640889167786
+        ],
+        "issue": null
+      },
+      {
+        "photo": "64f8069093f27b79cdc738a12d5529709b9c9b4a.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.10141663253307343,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.5709838271141052
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.5863955616950989
+        ],
+        "issue": null
+      },
+      {
+        "photo": "ea977e064ffbe82fa9cfb013d5f78a1ce173bacd.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Bacterial_spot",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.09705173224210739,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.6656253337860107
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.3800637125968933
+        ],
+        "issue": null
+      },
+      {
+        "photo": "43c578d73fad73a8e460fc2b856a7e89438e8914.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.7054009437561035,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.9441691637039185
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.7054009437561035
+        ],
+        "issue": null
+      },
+      {
+        "photo": "bc55e52987a8a3a5f24af02f28329b7cd0f6e903.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": "Tomato___Septoria_leaf_spot",
+        "agreement": "Tomato___Septoria_leaf_spot",
+        "field_support": 0.6509900689125061,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6416271328926086
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.6509900689125061
+        ],
+        "issue": null
+      },
+      {
+        "photo": "0983eb9a56ec57960cf8c60d09b579af17cb53e4.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.5472981333732605,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.3652029037475586
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.5472981333732605
+        ],
+        "issue": null
+      },
+      {
+        "photo": "be31bf3ebc4e4d9228933eec3f3bb0b19d166b73.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": "Tomato___Late_blight",
+        "field_only": "Tomato___Septoria_leaf_spot",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0033324307296425104,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.6592612862586975
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.9128606915473938
+        ],
+        "issue": null
+      },
+      {
+        "photo": "6aabb229b091eef06114f9adb902bcecb7573f78.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.4792132079601288,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.5531821846961975
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.4792132079601288
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9cec18c0d0d0062bf8ad27f73f00b2aac8333d10.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.4526864290237427,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.4984070360660553
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.4526864290237427
+        ],
+        "issue": null
+      },
+      {
+        "photo": "7cc7290404054b1aa0ac500c3140363e0d5e37d7.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.286729633808136,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.26986172795295715
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.44464337825775146
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f118e10d8736c00bc04ac689e41e1b6722ae7af6.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.06528488546609879,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.515471875667572
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.4122040569782257
+        ],
+        "issue": null
+      },
+      {
+        "photo": "8096cd5990b9df32c3f067d35e825ed435acd50a.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": "Tomato___Late_blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.11334194242954254,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.817703366279602
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.6526294946670532
+        ],
+        "issue": null
+      },
+      {
+        "photo": "bc05bf895bf7b74270004f8e095fdde22b38434c.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.07922766357660294,
+        "mobile_top": [
+          "Potato___Early_blight",
+          0.24197013676166534
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.4741807281970978
+        ],
+        "issue": null
+      },
+      {
+        "photo": "ed49ac6301d69db27f6a7f0e300e54b997071fcd.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.2574217915534973,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.7811036705970764
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.2574217915534973
+        ],
+        "issue": null
+      },
+      {
+        "photo": "2e3626afbdc9dc6702908a26ed9d9ffa0518e4fb.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": "Tomato___Late_blight",
+        "field_only": null,
+        "averaged": "Tomato___Late_blight",
+        "agreement": "Tomato___Late_blight",
+        "field_support": 0.5452678799629211,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.716606616973877
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.5452678799629211
+        ],
+        "issue": null
+      },
+      {
+        "photo": "5f6e6cab954b139153489dc7844ce4cd0e717455.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.04644345864653587,
+        "mobile_top": [
+          "Tomato___Leaf_Mold",
+          0.47409701347351074
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.44372934103012085
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f7accdfc7eb594fc9ecee77e4383e1b0a50d90f6.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.021587172523140907,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.8144452571868896
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.3663589656352997
+        ],
+        "issue": null
+      },
+      {
+        "photo": "7777c066549b895376f45f9ba14e4aa1bf8ba49e.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.25352051854133606,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.33867108821868896
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.25352051854133606
+        ],
+        "issue": null
+      },
+      {
+        "photo": "d3a60e43f76817969bf51a80723155584a86f98b.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": "Tomato___Late_blight",
+        "field_only": "Tomato___Late_blight",
+        "averaged": "Tomato___Late_blight",
+        "agreement": "Tomato___Late_blight",
+        "field_support": 0.9227275848388672,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.7657042145729065
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.9227275848388672
+        ],
+        "issue": null
+      },
+      {
+        "photo": "23dd406b6cbbac84355b50f959bcb33d7005f1f7.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": "Tomato___Leaf_Mold",
+        "field_only": "Tomato___Leaf_Mold",
+        "averaged": "Tomato___Leaf_Mold",
+        "agreement": "Tomato___Leaf_Mold",
+        "field_support": 0.6592978239059448,
+        "mobile_top": [
+          "Tomato___Leaf_Mold",
+          0.843793511390686
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.6592978239059448
+        ],
+        "issue": null
+      },
+      {
+        "photo": "ad03405815ede37733665edaa60e6c50c3ca2709.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.04003198817372322,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.36216363310813904
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.5369182825088501
+        ],
+        "issue": "small"
+      },
+      {
+        "photo": "9fe49e71c75c424721e478487758cdc150f2dc4a.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.5693734288215637,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.3691036105155945
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.5693734288215637
+        ],
+        "issue": null
+      },
+      {
+        "photo": "4372785e0322ceaf26376840e65bdfdd7c26ec95.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.10004811733961105,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.4620489776134491
+        ],
+        "field_top": [
+          "Tomato___healthy",
+          0.5788161158561707
+        ],
+        "issue": null
+      },
+      {
+        "photo": "e5c347d0a48f74e322fc6962ebc9607a7ee9a63f.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0781703069806099,
+        "mobile_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.2463405728340149
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.3337410092353821
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f2cf4c4a3cdab885b207423917cc8c164097015a.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.09800016134977341,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.4603334665298462
+        ],
+        "field_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.3289577066898346
+        ],
+        "issue": null
+      },
+      {
+        "photo": "5d71326dac02834ea139ce17d1762d8f51dce309.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": "Tomato___Late_blight",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.06614821404218674,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.9303991198539734
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.4049301743507385
+        ],
+        "issue": null
+      },
+      {
+        "photo": "b9f02b108b566ccde565d7dd484a7113b8fb172c.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.030928459018468857,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.2818332612514496
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.27206769585609436
+        ],
+        "issue": null
+      },
+      {
+        "photo": "9f62b551d3a5470ea8f6a8a4761d04874ec53651.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.003937372472137213,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.37439483404159546
+        ],
+        "field_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.5081755518913269
+        ],
+        "issue": null
+      },
+      {
+        "photo": "fac10a3510ed013c308b31ce27a388f62a7dce87.jpg",
+        "truth": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.017502309754490852,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.18882907927036285
+        ],
+        "field_top": [
+          "Tomato___healthy",
+          0.39406460523605347
+        ],
+        "issue": null
+      },
+      {
+        "photo": "bcccfa5bab1bd1f526be2b7bb8c201d7ce8ecd7c.jpg",
+        "truth": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "mobile": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "field_only": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "averaged": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "agreement": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "field_support": 0.8546792268753052,
+        "mobile_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.6032574772834778
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.8546792268753052
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f969eb7a904e7257d78f2b35caf251dae55145cc.jpg",
+        "truth": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "mobile": "Tomato___Tomato_mosaic_virus",
+        "field_only": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.16647149622440338,
+        "mobile_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.7051355838775635
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.8130446076393127
+        ],
+        "issue": null
+      },
+      {
+        "photo": "02a79106182b4763c4250f57cf2fb96e9d396035.jpg",
+        "truth": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "mobile": "Tomato___Septoria_leaf_spot",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0687776729464531,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.8361513614654541
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.5181882381439209
+        ],
+        "issue": null
+      },
+      {
+        "photo": "e02dccae222f07a1dab34ba2f259a6e69d44402a.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.21135273575782776,
+        "mobile_top": [
+          "Tomato___Bacterial_spot",
+          0.4562825560569763
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.21135273575782776
+        ],
+        "issue": null
+      },
+      {
+        "photo": "15395f4fc58e2aad9767dfa0128f127f42b639df.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": "Tomato___healthy",
+        "field_only": null,
+        "averaged": "Tomato___healthy",
+        "agreement": "Tomato___healthy",
+        "field_support": 0.5999040007591248,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.9938805103302002
+        ],
+        "field_top": [
+          "Tomato___healthy",
+          0.5999040007591248
+        ],
+        "issue": null
+      },
+      {
+        "photo": "004f5906ed63aa1c23fcbcf25f75b59d5a1550fa.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.13619819283485413,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.28483033180236816
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.23455457389354706
+        ],
+        "issue": null
+      },
+      {
+        "photo": "ac477f907fd32ba0492ce652e4a81616cdd70d2d.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.08339632302522659,
+        "mobile_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.5198885202407837
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.5846655964851379
+        ],
+        "issue": null
+      },
+      {
+        "photo": "19e46b41af1216702fe8fd696b11a3832fe67fd7.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": "Tomato___healthy",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.16308008134365082,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.9068225026130676
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.34069201350212097
+        ],
+        "issue": null
+      },
+      {
+        "photo": "18532d233613fabae9453c8f7479ece4fb250eca.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": "Tomato___healthy",
+        "field_only": "Tomato___healthy",
+        "averaged": "Tomato___healthy",
+        "agreement": "Tomato___healthy",
+        "field_support": 0.7886971235275269,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.9106021523475647
+        ],
+        "field_top": [
+          "Tomato___healthy",
+          0.7886971235275269
+        ],
+        "issue": null
+      },
+      {
+        "photo": "7ee5302c832f2ac1a0559a05d6c883d37e7bdca6.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.05511842295527458,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.40791448950767517
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.3622065782546997
+        ],
+        "issue": null
+      },
+      {
+        "photo": "8cee45453407abae2ffb2b155bf32224c5d86d63.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": null,
+        "field_only": "Tomato___Leaf_Mold",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.07730787992477417,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.42438629269599915
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.6745365262031555
+        ],
+        "issue": null
+      },
+      {
+        "photo": "620259d348fd86b1746c3783088090a87ae99d30.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.34523454308509827,
+        "mobile_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.3053896129131317
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.34523454308509827
+        ],
+        "issue": null
+      },
+      {
+        "photo": "de202707723109f997c277ceec243a2eb7f6cf8a.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": "Tomato___Leaf_Mold",
+        "field_only": "Tomato___Leaf_Mold",
+        "averaged": "Tomato___Leaf_Mold",
+        "agreement": "Tomato___Leaf_Mold",
+        "field_support": 0.8436071276664734,
+        "mobile_top": [
+          "Tomato___Leaf_Mold",
+          0.742935836315155
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.8436071276664734
+        ],
+        "issue": null
+      },
+      {
+        "photo": "f1bf41915559f88cf0ef7d574b540d20a3fa2b2c.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.4439116418361664,
+        "mobile_top": [
+          "Tomato___Leaf_Mold",
+          0.41393721103668213
+        ],
+        "field_top": [
+          "Tomato___Leaf_Mold",
+          0.4439116418361664
+        ],
+        "issue": null
+      }
+    ]
+  },
+  "demo": {
+    "policies": {
+      "mobile": {
+        "shown": 9,
+        "correct": 6,
+        "wrong": 3,
+        "withheld": 9,
+        "accuracy_when_shown": 0.6666666666666666
+      },
+      "field_only": {
+        "shown": 10,
+        "correct": 6,
+        "wrong": 4,
+        "withheld": 8,
+        "accuracy_when_shown": 0.6
+      },
+      "averaged": {
+        "shown": 8,
+        "correct": 6,
+        "wrong": 2,
+        "withheld": 10,
+        "accuracy_when_shown": 0.75
+      },
+      "agreement": {
+        "shown": 6,
+        "correct": 5,
+        "wrong": 1,
+        "withheld": 12,
+        "accuracy_when_shown": 0.8333333333333334
+      }
+    },
+    "photos": [
+      {
+        "photo": "01_Tomato___Late_blight.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": "Tomato___Late_blight",
+        "averaged": "Tomato___Late_blight",
+        "agreement": null,
+        "field_support": 0.03224286064505577,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.359404593706131
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.9372949600219727
+        ],
+        "issue": null
+      },
+      {
+        "photo": "02_Tomato___Late_blight.jpg",
+        "truth": "Tomato___Late_blight",
+        "mobile": null,
+        "field_only": "Tomato___Late_blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.050854604691267014,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.9129886031150818
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.9204211831092834
+        ],
+        "issue": null
+      },
+      {
+        "photo": "03_Tomato___Early_blight.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.05511665716767311,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.3643714487552643
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.3433411717414856
+        ],
+        "issue": null
+      },
+      {
+        "photo": "04_Tomato___Early_blight.jpg",
+        "truth": "Tomato___Early_blight",
+        "mobile": "Tomato___Early_blight",
+        "field_only": "Tomato___Early_blight",
+        "averaged": "Tomato___Early_blight",
+        "agreement": "Tomato___Early_blight",
+        "field_support": 0.7358421683311462,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.8706849217414856
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.7358421683311462
+        ],
+        "issue": null
+      },
+      {
+        "photo": "05_Tomato___healthy.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": "Tomato___healthy",
+        "field_only": "Tomato___healthy",
+        "averaged": "Tomato___healthy",
+        "agreement": "Tomato___healthy",
+        "field_support": 0.8009240031242371,
+        "mobile_top": [
+          "Tomato___healthy",
+          0.707702100276947
+        ],
+        "field_top": [
+          "Tomato___healthy",
+          0.8009240031242371
+        ],
+        "issue": null
+      },
+      {
+        "photo": "06_Tomato___healthy.jpg",
+        "truth": "Tomato___healthy",
+        "mobile": "Tomato___Early_blight",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.006820814684033394,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.8990991711616516
+        ],
+        "field_top": [
+          "Tomato___Tomato_mosaic_virus",
+          0.4885292947292328
+        ],
+        "issue": null
+      },
+      {
+        "photo": "07_Tomato___Leaf_Mold.jpg",
+        "truth": "Tomato___Leaf_Mold",
+        "mobile": "Tomato___Early_blight",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0171484537422657,
+        "mobile_top": [
+          "Tomato___Early_blight",
+          0.840997040271759
+        ],
+        "field_top": [
+          "Tomato___Bacterial_spot",
+          0.5398036241531372
+        ],
+        "issue": null
+      },
+      {
+        "photo": "08_Tomato___Septoria_leaf_spot.jpg",
+        "truth": "Tomato___Septoria_leaf_spot",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.005362996831536293,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.31294775009155273
+        ],
+        "field_top": [
+          "Tomato___Septoria_leaf_spot",
+          0.430799663066864
+        ],
+        "issue": null
+      },
+      {
+        "photo": "09_Tomato___Bacterial_spot.jpg",
+        "truth": "Tomato___Bacterial_spot",
+        "mobile": null,
+        "field_only": "Tomato___Early_blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.031049955636262894,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.4798751473426819
+        ],
+        "field_top": [
+          "Tomato___Early_blight",
+          0.8931495547294617
+        ],
+        "issue": null
+      },
+      {
+        "photo": "10_Tomato___Tomato_mosaic_virus.jpg",
+        "truth": "Tomato___Tomato_mosaic_virus",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.0075950114987790585,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.4431647062301636
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.3751164972782135
+        ],
+        "issue": null
+      },
+      {
+        "photo": "11_Tomato___Tomato_Yellow_Leaf_Curl_Virus.jpg",
+        "truth": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "mobile": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "field_only": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "averaged": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "agreement": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "field_support": 0.8382262587547302,
+        "mobile_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.9726510047912598
+        ],
+        "field_top": [
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          0.8382262587547302
+        ],
+        "issue": null
+      },
+      {
+        "photo": "12_Potato___Early_blight.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": null,
+        "field_only": "Potato___Late_blight",
+        "averaged": "Potato___Late_blight",
+        "agreement": "Potato___Late_blight",
+        "field_support": 0.6739580631256104,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.555917501449585
+        ],
+        "field_top": [
+          "Potato___Late_blight",
+          0.6739580631256104
+        ],
+        "issue": null
+      },
+      {
+        "photo": "13_Potato___Early_blight.jpg",
+        "truth": "Potato___Early_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.4102516770362854,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.7597413659095764
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.422626256942749
+        ],
+        "issue": null
+      },
+      {
+        "photo": "14_Potato___Late_blight.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": "Potato___Late_blight",
+        "field_only": "Potato___Early_blight",
+        "averaged": "Potato___Early_blight",
+        "agreement": null,
+        "field_support": 0.062301427125930786,
+        "mobile_top": [
+          "Potato___Late_blight",
+          0.6044826507568359
+        ],
+        "field_top": [
+          "Potato___Early_blight",
+          0.9151775240898132
+        ],
+        "issue": null
+      },
+      {
+        "photo": "15_Potato___Late_blight.jpg",
+        "truth": "Potato___Late_blight",
+        "mobile": null,
+        "field_only": null,
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.7888070940971375,
+        "mobile_top": [
+          "Tomato___Late_blight",
+          0.902895987033844
+        ],
+        "field_top": [
+          "Tomato___Late_blight",
+          0.7888070940971375
+        ],
+        "issue": null
+      },
+      {
+        "photo": "16_Corn_maize___Common_rust_.jpg",
+        "truth": "Corn_(maize)___Common_rust_",
+        "mobile": "Corn_(maize)___Common_rust_",
+        "field_only": "Corn_(maize)___Common_rust_",
+        "averaged": "Corn_(maize)___Common_rust_",
+        "agreement": "Corn_(maize)___Common_rust_",
+        "field_support": 0.9209355711936951,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9745268225669861
+        ],
+        "field_top": [
+          "Corn_(maize)___Common_rust_",
+          0.9209355711936951
+        ],
+        "issue": null
+      },
+      {
+        "photo": "17_Corn_maize___Northern_Leaf_Blight.jpg",
+        "truth": "Corn_(maize)___Northern_Leaf_Blight",
+        "mobile": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_only": null,
+        "averaged": "Corn_(maize)___Northern_Leaf_Blight",
+        "agreement": "Corn_(maize)___Northern_Leaf_Blight",
+        "field_support": 0.41578614711761475,
+        "mobile_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.7878661751747131
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.41578614711761475
+        ],
+        "issue": null
+      },
+      {
+        "photo": "18_Corn_maize___Cercospora_leaf_spot_Gray_leaf_spot.jpg",
+        "truth": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "mobile": null,
+        "field_only": "Corn_(maize)___Northern_Leaf_Blight",
+        "averaged": null,
+        "agreement": null,
+        "field_support": 0.1163296103477478,
+        "mobile_top": [
+          "Corn_(maize)___Common_rust_",
+          0.5600188374519348
+        ],
+        "field_top": [
+          "Corn_(maize)___Northern_Leaf_Blight",
+          0.6940398812294006
+        ],
+        "issue": null
+      }
+    ]
+  },
+  "all_shown": [
+    {
+      "budget": 1,
+      "total": 13,
+      "entropy": 1,
+      "include_crops": 1,
+      "lowest_score": 0,
+      "random_expected": 0.28888888888888886,
+      "second_model": 1,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 2,
+      "total": 13,
+      "entropy": 1,
+      "include_crops": 1,
+      "lowest_score": 0,
+      "random_expected": 0.5777777777777777,
+      "second_model": 2,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 3,
+      "total": 13,
+      "entropy": 2,
+      "include_crops": 2,
+      "lowest_score": 0,
+      "random_expected": 0.8666666666666667,
+      "second_model": 3,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 4,
+      "total": 13,
+      "entropy": 3,
+      "include_crops": 2,
+      "lowest_score": 1,
+      "random_expected": 1.1555555555555554,
+      "second_model": 4,
+      "second_model_crops": 2
+    },
+    {
+      "budget": 5,
+      "total": 13,
+      "entropy": 3,
+      "include_crops": 3,
+      "lowest_score": 2,
+      "random_expected": 1.4444444444444444,
+      "second_model": 5,
+      "second_model_crops": 3
+    },
+    {
+      "budget": 6,
+      "total": 13,
+      "entropy": 3,
+      "include_crops": 4,
+      "lowest_score": 3,
+      "random_expected": 1.7333333333333334,
+      "second_model": 5,
+      "second_model_crops": 4
+    },
+    {
+      "budget": 7,
+      "total": 13,
+      "entropy": 3,
+      "include_crops": 4,
+      "lowest_score": 3,
+      "random_expected": 2.022222222222222,
+      "second_model": 6,
+      "second_model_crops": 5
+    },
+    {
+      "budget": 8,
+      "total": 13,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 3,
+      "random_expected": 2.311111111111111,
+      "second_model": 6,
+      "second_model_crops": 5
+    },
+    {
+      "budget": 9,
+      "total": 13,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 4,
+      "random_expected": 2.6,
+      "second_model": 6,
+      "second_model_crops": 6
+    },
+    {
+      "budget": 10,
+      "total": 13,
+      "entropy": 4,
+      "include_crops": 5,
+      "lowest_score": 4,
+      "random_expected": 2.888888888888889,
+      "second_model": 7,
+      "second_model_crops": 7
+    },
+    {
+      "budget": 11,
+      "total": 13,
+      "entropy": 4,
+      "include_crops": 5,
+      "lowest_score": 4,
+      "random_expected": 3.1777777777777776,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 12,
+      "total": 13,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 5,
+      "random_expected": 3.466666666666667,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 13,
+      "total": 13,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 5,
+      "random_expected": 3.7555555555555555,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 14,
+      "total": 13,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 5,
+      "random_expected": 4.044444444444444,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 15,
+      "total": 13,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 5,
+      "random_expected": 4.333333333333333,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 16,
+      "total": 13,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 5,
+      "random_expected": 4.622222222222222,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 17,
+      "total": 13,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 5,
+      "random_expected": 4.911111111111111,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 18,
+      "total": 13,
+      "entropy": 7,
+      "include_crops": 7,
+      "lowest_score": 5,
+      "random_expected": 5.2,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 19,
+      "total": 13,
+      "entropy": 7,
+      "include_crops": 7,
+      "lowest_score": 5,
+      "random_expected": 5.488888888888889,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 20,
+      "total": 13,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 5,
+      "random_expected": 5.777777777777778,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 21,
+      "total": 13,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 6,
+      "random_expected": 6.066666666666666,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 22,
+      "total": 13,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 7,
+      "random_expected": 6.355555555555555,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 23,
+      "total": 13,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 8,
+      "random_expected": 6.644444444444445,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 24,
+      "total": 13,
+      "entropy": 9,
+      "include_crops": 9,
+      "lowest_score": 9,
+      "random_expected": 6.933333333333334,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 25,
+      "total": 13,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 9,
+      "random_expected": 7.222222222222222,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 26,
+      "total": 13,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 10,
+      "random_expected": 7.511111111111111,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 27,
+      "total": 13,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 10,
+      "random_expected": 7.8,
+      "second_model": 12,
+      "second_model_crops": 12
+    },
+    {
+      "budget": 28,
+      "total": 13,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 11,
+      "random_expected": 8.088888888888889,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 29,
+      "total": 13,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 8.377777777777778,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 30,
+      "total": 13,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 8.666666666666666,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 31,
+      "total": 13,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 8.955555555555556,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 32,
+      "total": 13,
+      "entropy": 12,
+      "include_crops": 12,
+      "lowest_score": 12,
+      "random_expected": 9.244444444444444,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 33,
+      "total": 13,
+      "entropy": 12,
+      "include_crops": 12,
+      "lowest_score": 12,
+      "random_expected": 9.533333333333333,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 34,
+      "total": 13,
+      "entropy": 12,
+      "include_crops": 12,
+      "lowest_score": 12,
+      "random_expected": 9.822222222222223,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 35,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 10.11111111111111,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 36,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 10.4,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 37,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 10.688888888888888,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 38,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 10.977777777777778,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 39,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 11.266666666666667,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 40,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 11.555555555555555,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 41,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 11.844444444444445,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 42,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 12.133333333333333,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 43,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 12.422222222222222,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 44,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 12.71111111111111,
+      "second_model": 13,
+      "second_model_crops": 13
+    },
+    {
+      "budget": 45,
+      "total": 13,
+      "entropy": 13,
+      "include_crops": 13,
+      "lowest_score": 13,
+      "random_expected": 13.0,
+      "second_model": 13,
+      "second_model_crops": 13
+    }
+  ],
+  "exercise": [
+    {
+      "budget": 1,
+      "total": 11,
+      "entropy": 1,
+      "include_crops": 1,
+      "lowest_score": 0,
+      "random_expected": 0.28205128205128205,
+      "second_model": 1,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 2,
+      "total": 11,
+      "entropy": 1,
+      "include_crops": 1,
+      "lowest_score": 0,
+      "random_expected": 0.5641025641025641,
+      "second_model": 2,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 3,
+      "total": 11,
+      "entropy": 2,
+      "include_crops": 2,
+      "lowest_score": 0,
+      "random_expected": 0.8461538461538461,
+      "second_model": 3,
+      "second_model_crops": 1
+    },
+    {
+      "budget": 4,
+      "total": 11,
+      "entropy": 2,
+      "include_crops": 2,
+      "lowest_score": 1,
+      "random_expected": 1.1282051282051282,
+      "second_model": 4,
+      "second_model_crops": 2
+    },
+    {
+      "budget": 5,
+      "total": 11,
+      "entropy": 2,
+      "include_crops": 3,
+      "lowest_score": 2,
+      "random_expected": 1.4102564102564104,
+      "second_model": 5,
+      "second_model_crops": 3
+    },
+    {
+      "budget": 6,
+      "total": 11,
+      "entropy": 2,
+      "include_crops": 3,
+      "lowest_score": 2,
+      "random_expected": 1.6923076923076923,
+      "second_model": 5,
+      "second_model_crops": 4
+    },
+    {
+      "budget": 7,
+      "total": 11,
+      "entropy": 3,
+      "include_crops": 3,
+      "lowest_score": 2,
+      "random_expected": 1.9743589743589745,
+      "second_model": 6,
+      "second_model_crops": 5
+    },
+    {
+      "budget": 8,
+      "total": 11,
+      "entropy": 3,
+      "include_crops": 3,
+      "lowest_score": 3,
+      "random_expected": 2.2564102564102564,
+      "second_model": 6,
+      "second_model_crops": 5
+    },
+    {
+      "budget": 9,
+      "total": 11,
+      "entropy": 3,
+      "include_crops": 4,
+      "lowest_score": 3,
+      "random_expected": 2.5384615384615383,
+      "second_model": 7,
+      "second_model_crops": 6
+    },
+    {
+      "budget": 10,
+      "total": 11,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 3,
+      "random_expected": 2.8205128205128207,
+      "second_model": 8,
+      "second_model_crops": 7
+    },
+    {
+      "budget": 11,
+      "total": 11,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 4,
+      "random_expected": 3.1025641025641026,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 12,
+      "total": 11,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 4,
+      "random_expected": 3.3846153846153846,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 13,
+      "total": 11,
+      "entropy": 4,
+      "include_crops": 4,
+      "lowest_score": 4,
+      "random_expected": 3.6666666666666665,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 14,
+      "total": 11,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 4,
+      "random_expected": 3.948717948717949,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 15,
+      "total": 11,
+      "entropy": 5,
+      "include_crops": 5,
+      "lowest_score": 4,
+      "random_expected": 4.230769230769231,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 16,
+      "total": 11,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 4,
+      "random_expected": 4.512820512820513,
+      "second_model": 8,
+      "second_model_crops": 8
+    },
+    {
+      "budget": 17,
+      "total": 11,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 4,
+      "random_expected": 4.794871794871795,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 18,
+      "total": 11,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 4,
+      "random_expected": 5.076923076923077,
+      "second_model": 9,
+      "second_model_crops": 9
+    },
+    {
+      "budget": 19,
+      "total": 11,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 5,
+      "random_expected": 5.358974358974359,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 20,
+      "total": 11,
+      "entropy": 6,
+      "include_crops": 6,
+      "lowest_score": 6,
+      "random_expected": 5.641025641025641,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 21,
+      "total": 11,
+      "entropy": 7,
+      "include_crops": 7,
+      "lowest_score": 7,
+      "random_expected": 5.923076923076923,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 22,
+      "total": 11,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 7,
+      "random_expected": 6.205128205128205,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 23,
+      "total": 11,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 8,
+      "random_expected": 6.487179487179487,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 24,
+      "total": 11,
+      "entropy": 8,
+      "include_crops": 8,
+      "lowest_score": 8,
+      "random_expected": 6.769230769230769,
+      "second_model": 10,
+      "second_model_crops": 10
+    },
+    {
+      "budget": 25,
+      "total": 11,
+      "entropy": 9,
+      "include_crops": 9,
+      "lowest_score": 9,
+      "random_expected": 7.051282051282051,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 26,
+      "total": 11,
+      "entropy": 9,
+      "include_crops": 9,
+      "lowest_score": 9,
+      "random_expected": 7.333333333333333,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 27,
+      "total": 11,
+      "entropy": 9,
+      "include_crops": 9,
+      "lowest_score": 9,
+      "random_expected": 7.615384615384615,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 28,
+      "total": 11,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 10,
+      "random_expected": 7.897435897435898,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 29,
+      "total": 11,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 10,
+      "random_expected": 8.179487179487179,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 30,
+      "total": 11,
+      "entropy": 10,
+      "include_crops": 10,
+      "lowest_score": 10,
+      "random_expected": 8.461538461538462,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 31,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 8.743589743589743,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 32,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 9.025641025641026,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 33,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 9.307692307692308,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 34,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 9.58974358974359,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 35,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 9.871794871794872,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 36,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 10.153846153846153,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 37,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 10.435897435897436,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 38,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 10.717948717948717,
+      "second_model": 11,
+      "second_model_crops": 11
+    },
+    {
+      "budget": 39,
+      "total": 11,
+      "entropy": 11,
+      "include_crops": 11,
+      "lowest_score": 11,
+      "random_expected": 11.0,
+      "second_model": 11,
+      "second_model_crops": 11
+    }
+  ]
+}

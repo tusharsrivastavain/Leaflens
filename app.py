@@ -17,7 +17,9 @@ sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 from advice import get_advice, spoken_text  # noqa: E402
 from field_note import CROP_NAMES, REASONS, SPREAD, field_note, read_photo  # noqa: E402
+from field_model import ENCODER, HEAD, FieldClassifier  # noqa: E402
 from generate_audio import audio_path  # noqa: E402
+from review_ui import review_desk, save_for_review  # noqa: E402
 from triage import CROPS, screen  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
@@ -32,6 +34,39 @@ def load_model():
     from infer import LeafClassifier
 
     return LeafClassifier()
+
+
+@st.cache_resource
+def load_field_model():
+    return FieldClassifier()
+
+
+def check_suggestion(image, image_id, label):
+    """Score the exact suggestion, without promoting a competing diagnosis."""
+    if not (ENCODER.is_file() and HEAD.is_file()):
+        return None, False
+    try:
+        classifier = load_field_model()
+        if label not in classifier.labels:
+            st.caption(t("This class is outside the second model's coverage.",
+                         "दूसरे मॉडल में यह श्रेणी शामिल नहीं है।"))
+            return None, False
+        if st.session_state.get("field_check", (None,))[0] != image_id:
+            st.session_state.field_check = (image_id, classifier.predict(image))
+        predictions = st.session_state.field_check[1]
+    except (ImportError, OSError, ValueError, RuntimeError):
+        st.caption(t("Second model unavailable. Showing the original scan only.",
+                     "दूसरा मॉडल उपलब्ध नहीं है। केवल पहला अनुमान दिखाया गया है।"))
+        return None, False
+    score = dict(predictions)[label]
+    disagree = predictions[0][0] != label
+    if disagree:
+        st.warning(t(f"The models disagree. The second model scored this suggestion {score:.1%}. Ask an officer to check the leaf.",
+                     f"दोनों मॉडल के अनुमान अलग हैं। दूसरे मॉडल ने इस अनुमान को {score:.1%} दिया। कृषि अधिकारी से जाँच कराएँ।"))
+    else:
+        st.caption(t(f"The second model ranks the same match first ({score:.1%}). Both can be wrong.",
+                     f"दूसरे मॉडल में भी यही अनुमान पहले स्थान पर है ({score:.1%})। दोनों गलत हो सकते हैं।"))
+    return score, disagree
 
 
 def voice(label, lang):
@@ -85,6 +120,7 @@ def photo_input():
             "11": ("Tomato", t("Tomato · A", "टमाटर · A")),
             "02": ("Tomato", t("Tomato · B", "टमाटर · B")),
             "03": ("Tomato", t("Tomato · C", "टमाटर · C")),
+            "06": ("Tomato", t("Tomato · D", "टमाटर · D")),
             "16": ("Corn_(maize)", t("Maize · A", "मक्का · A")),
         }
         choice = st.selectbox(t("Field example", "खेत का उदाहरण"), list(samples),
@@ -185,6 +221,7 @@ def show_result(raw, crop, demo):
                    "मॉडल चल नहीं सका। इंस्टॉलेशन और मॉडल की फ़ाइलें जाँचें।"))
         return
     advice = get_advice(result.advice_label, lang)
+    support, disagree = None, False
     with st.container(border=True):
         photo, finding = st.columns([2, 3])
         with photo:
@@ -194,17 +231,21 @@ def show_result(raw, crop, demo):
                 st.caption(t("POSSIBLE MATCH", "संभावित पहचान"))
                 st.subheader(advice["name"])
                 score = result.scores[0][1]
-                st.progress(score, text=t(f"Model score · {score:.0%}", f"मॉडल स्कोर · {score:.0%}"))
+                st.progress(score, text=t(f"MobileNet score · {score:.0%}", f"MobileNet स्कोर · {score:.0%}"))
                 st.caption(t("Even a high score can be wrong.", "ऊँचा स्कोर भी गलत हो सकता है।"))
             else:
                 st.subheader(t("Check again", "दोबारा जाँचें"))
                 st.warning(t(*REASONS[result.reason]))
+        if result.accepted:
+            support, disagree = check_suggestion(image, image_id, result.advice_label)
+        guidance_label = "_default" if disagree else result.advice_label
+        guidance = get_advice(guidance_label, lang)
         st.markdown(t("**What to check next**", "**अब क्या देखें**"))
-        for step in advice["steps"]:
+        for step in guidance["steps"]:
             st.markdown(f"- {step}")
-        if advice.get("needs_expert_review"):
+        if guidance.get("needs_expert_review"):
             st.caption(t("Draft guidance awaiting expert review.", "विशेषज्ञ की समीक्षा अभी बाकी है।"))
-        voice(result.advice_label, lang)
+        voice(guidance_label, lang)
     if result.accepted:
         explain_match(image, result, image_id)
     with st.expander(t("Take a note to an agriculture officer", "कृषि अधिकारी के लिए विवरण बनाएँ")):
@@ -213,9 +254,10 @@ def show_result(raw, crop, demo):
         st.caption(t("Includes a smaller photo without location tags and a Hindi–English summary. You choose who sees it.",
                      "इसमें बिना स्थान की जानकारी वाली छोटी फ़ोटो और हिन्दी-अंग्रेज़ी विवरण है। इसे आप खुद साझा कर सकते हैं।"))
         st.download_button(t("Download field note", "विवरण डाउनलोड करें"),
-                           field_note(image, crop, result, spread, demo),
+                           field_note(image, crop, result, spread, demo, disagreement=disagree),
                            file_name="LeafLens.html", mime="text/html", on_click="ignore")
     if result.accepted and not demo:
+        save_for_review(image, crop, result, t, support)
         feedback(raw, result, image_id)
 
 
@@ -223,11 +265,19 @@ header, language = st.columns([3, 2], vertical_alignment="center")
 header.title("🌿 LeafLens")
 lang = language.radio("भाषा / Language", ["hi", "en"], horizontal=True, key="language",
                       format_func={"hi": "हिन्दी", "en": "English"}.get)
-st.write(t("Check a leaf and decide what to show an expert.",
-           "पत्ती की जाँच करें और जानें कि विशेषज्ञ को क्या दिखाएँ।"))
-raw, crop, demo = photo_input()
-if raw:
-    show_result(raw, crop, demo)
+mode = st.segmented_control(
+    t("Workspace", "कार्य"), ["scan", "desk"], default="scan", required=True,
+    format_func={"scan": t("Scan a leaf", "पत्ती जाँचें"), "desk": t("Review desk", "समीक्षा")}.get,
+    label_visibility="collapsed", key="workspace", width="stretch",
+)
+if mode == "desk":
+    review_desk(t, lang)
+else:
+    st.write(t("Check a leaf here. Open the review desk to see which AI suggestions an officer should double-check first.",
+               "यहाँ पत्ती की जाँच करें। समीक्षा में देखें कि अधिकारी किन अनुमानों को पहले जाँच सकते हैं।"))
+    raw, crop, demo = photo_input()
+    if raw:
+        show_result(raw, crop, demo)
 
 st.divider()
 st.caption(t("Research prototype · 17 classes across tomato, potato and maize. Field photos can mislead the model. Confirm with a Krishi Vigyan Kendra (KVK) before acting.",
