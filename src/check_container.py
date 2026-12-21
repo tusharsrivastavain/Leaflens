@@ -5,6 +5,7 @@ from pathlib import Path
 from agent_runtime import agent_model, backend, has_room
 from field_model import FieldClassifier, IDENTIFICATION
 from field_note import read_photo
+from generate_audio import audio_path
 from infer import LeafClassifier
 from leaf_agents import review_leaf
 from review import load_replay
@@ -19,6 +20,10 @@ def main():
     root = Path(__file__).resolve().parents[1]
     image = read_photo(next((root / "tests/field_photos").glob("06_*.jpg")).read_bytes())
     mobile, field = LeafClassifier(), FieldClassifier()
+    for label in ["_default", *mobile.labels]:
+        for lang in ("hi", "en"):
+            if not audio_path(label, lang).stat().st_size:
+                raise RuntimeError("Missing voice guidance")
     identifier = FieldClassifier(IDENTIFICATION, field.encoder)
     if not load_replay()[0] or len(identifier.predict(image)) != 45:
         raise RuntimeError("Missing review or identification data")

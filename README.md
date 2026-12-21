@@ -20,11 +20,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip install -r requirements-field.txt
 python src/field_model.py
-python src/generate_audio.py
 python -m streamlit run app.py
 ```
 
-Generate speech once online. This sends only the static guidance text to gTTS. The 36 cached MP3 files in `audio/` are ignored by Git. Regenerate after changing guidance. If a clip is missing, voice generation requires an explicit click and internet access. Inference works offline with a local server. A hosted Streamlit deployment needs connectivity and processes photos on that server.
+The repository includes 36 static Hindi and English MP3 clips in `data/guidance/`. After editing the text, run `python src/generate_audio.py` online to generate missing clips in `audio/` and copy those into `data/guidance/` before committing. Only static guidance text goes to gTTS. Inference works offline with a local server. A hosted Streamlit deployment needs connectivity and processes photos on that server.
 
 ### Identify a vegetable, fruit or leaf
 
@@ -226,7 +225,7 @@ The field-adapted model is shipped in `models/leaflens.tflite` because it lifts 
 
 ### CLI and Docker
 
-The CLI prints raw predictions without app safeguards. Docker attempts online speech generation during the build. Check the cache before an offline event.
+The CLI prints raw predictions without app safeguards. Docker includes the bundled speech clips.
 
 ```bash
 python src/infer.py tests/field_photos/14_Potato___Late_blight.jpg

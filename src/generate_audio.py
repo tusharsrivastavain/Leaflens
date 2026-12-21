@@ -17,7 +17,9 @@ AUDIO_DIR = Path(__file__).resolve().parent.parent / "audio"
 
 def audio_path(label, lang):
     digest = hashlib.sha256(f"{lang}|{spoken_text(label, lang)}".encode()).hexdigest()[:16]
-    return AUDIO_DIR / f"{digest}_{lang}.mp3"
+    name = f"{digest}_{lang}.mp3"
+    bundled = AUDIO_DIR.parent / "data" / "guidance" / name
+    return bundled if bundled.is_file() else AUDIO_DIR / name
 
 
 def main():

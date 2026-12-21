@@ -1,6 +1,8 @@
 # LeafLens on EC2 with Docker
 
-Build from the project folder on your Docker host. The image runs Streamlit, MobileNet, DINOv2 and the optional Qwen3-VL agents in one Linux container. No laptop, GPU, Ollama, AWS credentials or model API key is required at runtime. The build needs internet access for Python packages, model weights, the inference engine and optional voice clips.
+Build from the project folder on your Docker host. The image runs Streamlit, MobileNet, DINOv2 and the optional Qwen3-VL agents in one Linux container. No laptop, GPU, Ollama, AWS credentials or model API key is required at runtime. The build needs internet access for Python packages, model weights and the inference engine. The repository includes both languages of the static voice guidance.
+
+Use a current Docker release with BuildKit. If a model download is interrupted, rerun the same build on the same host to reuse the download cache. Every model is verified against a pinned checksum.
 
 ## Choose the build
 

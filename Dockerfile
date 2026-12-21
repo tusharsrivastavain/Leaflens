@@ -24,8 +24,7 @@ RUN --mount=type=cache,id=leaflens-encoder,target=/cache,sharing=locked \
     if [ "$FIELD_CHECK" = "1" ]; then pip install --no-cache-dir -r requirements-field.txt && LEAFLENS_BUILD_CACHE=/cache python src/field_model.py; fi
 COPY data/advice.json data/advice.json
 COPY models/ models/
-COPY src/advice.py src/generate_audio.py src/
-RUN mkdir -p audio && (python src/generate_audio.py || true)
+COPY data/guidance/ audio/
 COPY .streamlit/config.toml .streamlit/config.toml
 COPY tests/field_photos/ tests/field_photos/
 COPY data/review/ data/review/
