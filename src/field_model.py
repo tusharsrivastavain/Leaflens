@@ -8,6 +8,8 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 ENCODER = ROOT / "data/plantdoc/dinov2-small.onnx"
 HEAD = ROOT / "models/field_head.npz"
+IDENTIFICATION = ROOT / "models/identification.npz"
+MIN_SCORE = 0.5
 DIGEST = "7cfc69bd1874d20b9dbecdab057f21aeac7b90c2f560bd0fb66af86c78024f62"
 URL = "https://huggingface.co/onnx-community/dinov2-small-ONNX/resolve/main/onnx/model_quantized.onnx"
 
@@ -46,9 +48,9 @@ class Encoder:
 
 
 class FieldClassifier:
-    def __init__(self):
-        self.encoder = Encoder()
-        with np.load(HEAD, allow_pickle=False) as data:
+    def __init__(self, head=HEAD, encoder=None):
+        self.encoder = encoder or Encoder()
+        with np.load(head, allow_pickle=False) as data:
             self.labels = data["labels"].tolist()
             self.weights = data["weights"]
             self.bias = data["bias"]
@@ -61,13 +63,6 @@ class FieldClassifier:
 
 
 if __name__ == "__main__":
-    import requests
+    from setup_agents import fetch_verified
 
-    if not ENCODER.exists() or hashlib.sha256(ENCODER.read_bytes()).hexdigest() != DIGEST:
-        response = requests.get(URL, timeout=90)
-        response.raise_for_status()
-        if hashlib.sha256(response.content).hexdigest() != DIGEST:
-            raise ValueError("Unexpected encoder checksum")
-        ENCODER.parent.mkdir(parents=True, exist_ok=True)
-        ENCODER.write_bytes(response.content)
-    print("Verified", ENCODER.name)
+    fetch_verified(ENCODER, URL, DIGEST)

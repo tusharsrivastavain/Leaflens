@@ -4,7 +4,7 @@
 
 LeafLens helps a field worker choose which AI suggestions to double-check with an agriculture officer. A second classifier scores the first model's suggestion. The worker can prioritize the weakest support or give every crop a turn. The officer can open a single offline file and return an independent assessment without seeing either AI answer.
 
-The Hindi and English prototype covers tomato, potato and maize. Photograph one leaf to get a possible match or a reason to retake the photo. The app runs on a laptop with a quantized 2.53 MB MobileNetV2. The model file size excludes Python, the runtime and cached speech.
+The Hindi and English prototype can suggest names for 32 kinds of produce and 13 leaf types. Disease screening covers tomato, potato and maize leaves. The 2.53 MB MobileNetV2 file size excludes identification, the runtime and cached speech.
 
 Built for the Sustainability theme of [Neural Nexus, Elevate 3.0](https://api.unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619). See the new two-page review proposal in [Word](docs/LeafLens-Review-Abstract.docx) or [PDF](docs/LeafLens-Review-Abstract.pdf). Fill in team and college details before submission. The [original single-scan proposal](docs/LeafLens-Abstract.pdf) is also available.
 
@@ -18,26 +18,55 @@ Use Python 3.11 for the pinned training and app dependencies. On Windows, replac
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+python -m pip install -r requirements-field.txt
+python src/field_model.py
 python src/generate_audio.py
 python -m streamlit run app.py
 ```
 
 Generate speech once online. This sends only the static guidance text to gTTS. The 36 cached MP3 files in `audio/` are ignored by Git. Regenerate after changing guidance. If a clip is missing, voice generation requires an explicit click and internet access. Inference works offline with a local server. A hosted Streamlit deployment needs connectivity and processes photos on that server.
 
+### Identify a vegetable, fruit or leaf
+
+Choose **English → Upload or Camera → Other / unsure · Identify**. Centre one item in daylight. Try a carrot, cucumber, bell pepper or tomato. A recognized tomato, potato or maize leaf requires confirmation before disease screening. For uncertain results and other crops you can download a bilingual photo note for an officer.
+
+The [identifier](models/identification.npz) uses a separate logistic regression model on frozen DINOv2 features. It learned from 674 images sampled from [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset) and [Food and Vegetables](https://huggingface.co/datasets/jeffbrian/Food_and_Vegetables). We reserved non-training images first and filtered likely duplicates using perceptual hashes, including mirrored copies. Check dataset rights before redistributing photos.
+
+| [Small evaluation](docs/identification.json) | Photos | Correct first choice | Shown at score ≥ 0.50 | Correct among shown |
+|---|---:|---:|---:|---:|
+| Produce | 146 | 135 | 129 | 125 |
+| Leaves | 65 | 54 | 54 | 49 |
+
+These counts measure identification on known classes before app photo-quality checks. They do not establish field performance, disease accuracy or reliable detection of unfamiliar objects. The model can confidently mislabel an unsupported item. To reproduce, run `python src/fetch_identification.py` online, then `python src/train_identification.py` after the encoder setup above.
+
 ### Optional live second model
 
-The review replay includes the [stored second-model scores](data/review/field_support.json). It works immediately after the basic setup. To enable the live check on new photos too, install the extra runtime and download the encoder once while online.
+Identification and live second checks share the encoder installed above. If you skipped the following two steps, the original leaf scanner, photo notes and [stored review scores](data/review/field_support.json) still work.
 
 ```bash
 python -m pip install -r requirements-field.txt
 python src/field_model.py
 ```
 
-Restart Streamlit after setup. Docker builds can use `docker build --build-arg FIELD_CHECK=1 -t leaflens .`. The default build keeps the original scanner. The extra model uses a [24.4 MB quantized ONNX encoder](https://huggingface.co/onnx-community/dinov2-small-ONNX/blob/main/onnx/model_quantized.onnx) based on [Meta's DINOv2 Small](https://huggingface.co/facebook/dinov2-small) and a local [classification head](models/field_head.npz). The download script checks the encoder's SHA-256. Photos stay on the Streamlit server during inference.
+Restart Streamlit after setup. Docker builds include crop identification, the live field check and CPU agents by default. See [EC2 Docker build and verification](docs/EC2.md) for the smaller image. The field model uses a [24.4 MB quantized ONNX encoder](https://huggingface.co/onnx-community/dinov2-small-ONNX/blob/main/onnx/model_quantized.onnx) based on [Meta's DINOv2 Small](https://huggingface.co/facebook/dinov2-small) and a local [classification head](models/field_head.npz). The download script checks the encoder's SHA-256. Photos stay on the Streamlit server during inference.
 
 Try **English → Examples → Tomato · D**. In the local run, MobileNet scored early blight at 89.9%. The second model gave the same suggestion 0.7%. The screen shows the original hypothesis and a warning. The text and audio switch to retake and referral guidance, and the note asks for an independent assessment. Neither score is a calibrated probability that a disease is present.
 
 The second model covers 13 classes. It cannot assess healthy maize or potato, tomato target spot or tomato spider mites. The original 17-class scanner still handles those categories. If a case in the desk has no second-model score, the desk uses entropy for that batch. Both models learned from PlantDoc, so they can make the same mistake.
+
+### When a leaf scan is uncertain
+
+If the mobile score falls below 60% for the selected crop or the live models disagree, LeafLens asks MobileNet and DINOv2 to compare the original photo and two square regions. A crop mismatch on the original stops this check. Regions with a crop mismatch are excluded. The app lists up to three disease labels by how often each model put them first. The views share pixels and cannot independently confirm a diagnosis.
+
+On the additional PlantDoc development set, 30 photos had a weak initial score. The app displayed leads for 29 and the reference label appeared somewhere in the list for 19 of the 30. This measures shortlist coverage, not diagnostic accuracy. No case met the consistency check across both models and all three views.
+
+When relevant, the app asks about signs described by University of Minnesota Extension for [leaf mold](https://extension.umn.edu/disease-management/tomato-leaf-mold), [bacterial spot](https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper) and [early blight](https://extension.umn.edu/disease-management/early-blight-tomato-and-potato). The downloaded note records the grower's observation and withholds the uncertain labels. This workflow uses local models and fixed decision rules. No API key is needed.
+
+### Optional AI agents on EC2
+
+Use the [Docker guide](docs/EC2.md) to build and verify the CPU image. Choose **English → Examples → Tomato · D → Run AI agents**. A vision agent chooses a region to inspect. A research agent selects local symptom references. A comparison agent picks a check from the models' shortlist or abstains. A verification agent can veto that check and suggest another photo. All four roles use one Qwen3-VL model. A choice prioritizes what to inspect and does not count as independent confirmation.
+
+With the development photos and CPU bundle available, `python src/eval_agents.py --one-per-crop` runs a small smoke test on the first weak case per available crop. The full `python src/eval_agents.py` compares the agent's priority with the original first lead on the same cases and counts abstentions. The agent has not demonstrated an accuracy gain.
 
 ### 60-second review demo
 

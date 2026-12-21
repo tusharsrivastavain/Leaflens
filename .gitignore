@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
 .venv/
+.leaflens/
+LeafLens-EC2.zip
 data/plantvillage/
 data/_pv_tmp/
 data/plantdoc/

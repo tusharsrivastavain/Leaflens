@@ -11,6 +11,7 @@ CROPS = ("Tomato", "Potato", "Corn_(maize)")
 class Screening:
     reason: str
     scores: tuple = ()
+    observation: tuple = ()
 
     @property
     def accepted(self):

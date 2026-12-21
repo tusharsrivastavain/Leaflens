@@ -14,7 +14,10 @@ from PIL import Image
 try:  # lightweight runtime if installed, otherwise full TensorFlow
     from tflite_runtime.interpreter import Interpreter
 except ImportError:  # pragma: no cover
-    from tensorflow.lite.python.interpreter import Interpreter
+    try:
+        from ai_edge_litert.interpreter import Interpreter
+    except ImportError:
+        from tensorflow.lite.python.interpreter import Interpreter
 
 IMG_SIZE = (224, 224)
 ROOT = Path(__file__).resolve().parent.parent

@@ -1,4 +1,6 @@
 .venv/
+.leaflens/
+LeafLens-EC2.zip
 .git/
 __pycache__/
 *.pyc
